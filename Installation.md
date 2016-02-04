@@ -23,5 +23,5 @@ idl -vm=Path-to-lidartools/lidartools.sav```
 
 Note: The tools have been tested to work for ENVI 4.7, 4.8 and ENVI 5.0. If it is not working for your version of ENVI, the best option would be to [download the source codes](http://code.google.com/p/bcal-lidar-tools/source), and recompile the program in your machine.
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/MenuBarScreen.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/MenuBarScreen.jpg)
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/bcal_tools_envi5.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/bcal_tools_envi5.jpg)
+[[images/MenuBarScreen.jpg]]
+[[images/bcal_tools_envi5.jpg]]

@@ -19,4 +19,4 @@ This tool is meant to convert one or more LAS format data files to text (ascii) 
   * For more information on this tool, please refer to:
     * Ehinger, S. 2010. [Design, development, and application of LiDAR data processing tools](http://bcal.geology.isu.edu/docs/Ehinger_thesis_0629_Final.pdf). Masters Thesis. Idaho State University, Department of Geosciences.
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/LASScreen.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/LASScreen.jpg)
+[[images/LASScreen.jpg]]

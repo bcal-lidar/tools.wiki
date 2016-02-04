@@ -51,4 +51,4 @@ This tool is meant to convert LiDAR point data into various raster vegetation pr
   * For detailed description of these vegetation products, refer to:
     * Evans, J., Hudak, A., Faux, R. and Smith, A.M., 2009. [Discrete Return Lidar in Natural Resources: Recommendations for Project Planning, Data Processing, and Deliverables](http://dx.doi.org/10.3390/rs1040776). Remote Sensing, 1(4): 776-794.
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/VegProd.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/VegProd.jpg)
+[[images/VegProd.jpg]]

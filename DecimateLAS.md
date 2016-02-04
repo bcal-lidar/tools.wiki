@@ -14,6 +14,6 @@ This tool is meant to decimate (or reduce number of lidar points from) one or mo
   * This tool requires data that are in the LAS format.
 
 ### Decimate by number ###
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/DecimateScreen.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/DecimateScreen.jpg)
+[[images/DecimateScreen.jpg]]
 ### Decimate by percent ###
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/DecimateScreenPercent.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/DecimateScreenPercent.jpg)
+[[images/DecimateScreenPercent.jpg]]

@@ -29,6 +29,6 @@ Use the [raster tool](RasterizeLAS) to create various raster products from your 
 
 # Data Processing Workflow #
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/LiDARWorkflow.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/LiDARWorkflow.jpg)
+[[images/LiDARWorkflow.jpg]]
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=1djbk3Gx2m0' target='_blank'><img src='http://img.youtube.com/vi/1djbk3Gx2m0/0.jpg' width='425' height=344 /></a>

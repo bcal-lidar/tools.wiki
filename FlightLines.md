@@ -14,4 +14,4 @@ This tool is meant to extract separate LAS files for each flight line from time 
   * This tool requires data that are in the LAS format, and the LAS file has GPS time field stored for each points.
 
 ### Flight Lines Extraction ###
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/FlightLAS.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/FlightLAS.jpg)
+[[images/FlightLAS.jpg]]

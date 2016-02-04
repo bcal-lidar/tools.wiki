@@ -23,4 +23,8 @@ This tool is meant to filter LiDAR data into ground and vegetation classes, and 
   * For more information on the filtering algorithm, see:
     * [Streutker, D. and Glenn, N., 2006. LiDAR measurement of sagebrush steppe vegetation heights. Remote Sensing of Environment, 102, 135-145.](http://bcal.geology.isu.edu/manuscripts/Streutker_2006_RSE.pdf)
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=CdQszsR8vfo' target='_blank'><img src='http://img.youtube.com/vi/CdQszsR8vfo/0.jpg' width='425' height=344 /></a>![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/FilterScreen.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/FilterScreen.jpg)
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=CdQszsR8vfo'
+target='_blank'><img src='http://img.youtube.com/vi/CdQszsR8vfo/0.jpg'
+width='425' height=344 /></a>
+
+[[images/FilterScreen.jpg]]

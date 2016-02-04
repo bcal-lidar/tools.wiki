@@ -20,4 +20,4 @@ This tool is used to display information and descriptive statistics about a sing
 
 This tool requires data that are in the LAS format.
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/LASDataInfo.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/LASDataInfo.jpg)
+[[images/LASDataInfo.jpg]]

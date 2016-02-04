@@ -10,24 +10,24 @@ This tool is meant to export LAS file(s) into new LAS file(s) by return number, 
 
 ### Export by returns ###
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_return.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_return.jpg)
+[[images/ExportLAS_return.jpg]]
 
 ### Export by number of returns ###
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_ReturnNo.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_ReturnNo.jpg)
+[[images/ExportLAS_ReturnNo.jpg]]
 
 ### Export by classification ###
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_class.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_class.jpg)
+[[images/ExportLAS_class.jpg]]
 
 ### Export by elevation ###
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_elev.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_elev.jpg)
+[[images/ExportLAS_elev.jpg]]
 
 ### Export by intensity ###
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_intensity.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_intensity.jpg)
+[[images/ExportLAS_intensity.jpg]]
 
 ### Export by scan angle ###
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_scan.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ExportLAS_scan.jpg)
+[[images/ExportLAS_scan.jpg]]

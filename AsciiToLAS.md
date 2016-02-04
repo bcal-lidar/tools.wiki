@@ -20,4 +20,4 @@ This tool is meant to convert ascii data in one or more text files to LAS format
 
 This tool assumes that all of the input text files have the same format.
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/AsciiScreen.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/AsciiScreen.jpg)
+[[images/AsciiScreen.jpg]]

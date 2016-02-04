@@ -18,4 +18,4 @@ Input LAS file must be [height filtered](HeightFiltering). If the LAS file is he
   * For more information on this tool, please refer to:
     * Ehinger, S. 2010. [Design, development, and application of LiDAR data processing tools](http://bcal.geology.isu.edu/docs/Ehinger_thesis_0629_Final.pdf). Masters Thesis. Idaho State University, Department of Geosciences.
 
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/VegGroups.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/VegGroups.jpg)
+[[images/VegGroups.jpg]]

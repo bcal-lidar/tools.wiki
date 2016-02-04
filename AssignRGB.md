@@ -26,7 +26,7 @@ This tool is meant to assign RGB color data into LAS 1.2 files from multiband im
   * This tool requires data that are in the LAS format.
 
 ### RGB from orthoimagery ###
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/RGB_ortho.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/RGB_ortho.jpg)
+[[images/RGB_ortho.jpg]]
 
 ### Color palette ###
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/shadingcolors.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/shadingcolors.jpg)
+[[images/shadingcolors.jpg]]

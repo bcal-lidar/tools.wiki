@@ -14,7 +14,8 @@ BCAL LiDAR Tools are open-source tools for processing, analyzing and visualizing
 
   * Follow the [installation instructions here](Installation). Version 2.x.x can be run with free [IDL Virtual Machine](http://www.exelisvis.com/Support/HelpArticlesDetail/TabId/219/ArtMID/900/ArticleID/12395/The-IDL-Virtual-Machine.aspx), and does not need ENVI software.
 
-<img src='http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ViewerScreen.jpg' align='right' width='300px'>
+[[images/ViewerScreen.jpg]]
+
 <b>Using the Tools</b>
 
 <ul><li>Please visit <a href='TableOfContents'>wiki pages</a> for further help on using the tools.<br>

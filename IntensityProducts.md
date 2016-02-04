@@ -19,7 +19,7 @@ This tool is meant to convert LiDAR point data into various raster intensity pro
     * **Maximum Intensity** - The point with the maximum intensity value within each pixel
     * **Mean Intensity** - The mean intensity of all points within each pixel
     * **St. Dev Intensity** - The standard deviation of intensity value of all points within each pixel
-  * The following products require the LiDAR data to have been processed through the [height filtering](HeightFiltering.md):
+  * The following products require the LiDAR data to have been processed through the [height filtering](HeightFiltering):
     * **Minimum Vegetation Intensity** - The vegetation point with the minimum intensity value within each pixel
     * **Maximum Vegetation Intensity** - The vegetation point with the maximum intensity value within each pixel
     * **Mean Vegetation Intensity** - The mean intensity of all vegetation points within each pixel
@@ -37,7 +37,7 @@ This tool is meant to convert LiDAR point data into various raster intensity pro
   * This tool requires data that are in the LAS format.
   * The raster products are saved as one or more ENVI data files, with each product as an individual band. If a single file is processed, or multiple files mosaicked, the output file is immediately opened in an ENVI display window.
   * If multiple input files are selected, this tool may leave artifacts along the seams of the input files. This is due to processing the input files individually and the resulting lack of points near at the seams.
-  * Tip: If the input files overlap, then the output raster should be seamless. Use the [buffering tool](BufferLAS.md) to create overlapping LAS files.
+  * Tip: If the input files overlap, then the output raster should be seamless. Use the [buffering tool](BufferLAS) to create overlapping LAS files.
   * This tool currently uses simple nearest neighbor-type interpolation, which may not be optimal in some cases.
 
 ![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/IntensityProducts.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/IntensityProducts.jpg)

@@ -10,7 +10,7 @@ This viewer is used to display lidar point data.
     * Drag while holding down the right mouse button to translate the data.
     * Use the mouse scroll wheel to zoom the data in and out.
   * The data can be viewed as points, a wire mesh, or a surface.
-  * The data colors can be set to correspond to elevation, intensity, vegetation height (if the data has been [filtered](HeightFiltering.md)), return number, scan angle, classification, or an image.
+  * The data colors can be set to correspond to elevation, intensity, vegetation height (if the data has been [filtered](HeightFiltering)), return number, scan angle, classification, or an image.
   * The colors of the data, background, and optional axes are all customizable.
   * The viewer also includes the capability to save a screen capture.
 

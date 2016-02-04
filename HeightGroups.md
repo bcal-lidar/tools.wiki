@@ -2,7 +2,7 @@
 
 This tool is meant to separate input LAS file into user-specified vegetation height groups.  This kind of separation can be useful for performing analysis in voxel space.
 
-Input LAS file must be [height filtered](HeightFiltering.md). If the LAS file is height filtered outside BCAL LiDAR tools, LAS file should be [pre-processed](PrepareLAS.md) before running through this tool.
+Input LAS file must be [height filtered](HeightFiltering). If the LAS file is height filtered outside BCAL LiDAR tools, LAS file should be [pre-processed](PrepareLAS) before running through this tool.
 
 ## Usage: ##
 

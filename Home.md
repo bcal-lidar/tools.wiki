@@ -12,12 +12,12 @@ BCAL LiDAR Tools are open-source tools for processing, analyzing and visualizing
 
 **Installation Instructions**
 
-  * Follow the [installation instructions here](Installation.md). Version 2.x.x can be run with free [IDL Virtual Machine](http://www.exelisvis.com/Support/HelpArticlesDetail/TabId/219/ArtMID/900/ArticleID/12395/The-IDL-Virtual-Machine.aspx), and does not need ENVI software.
+  * Follow the [installation instructions here](Installation). Version 2.x.x can be run with free [IDL Virtual Machine](http://www.exelisvis.com/Support/HelpArticlesDetail/TabId/219/ArtMID/900/ArticleID/12395/The-IDL-Virtual-Machine.aspx), and does not need ENVI software.
 
 <img src='http://bcal-lidar-tools.googlecode.com/svn/wiki/images/ViewerScreen.jpg' align='right' width='300px'>
 <b>Using the Tools</b>
 
-<ul><li>Please visit <a href='TableOfContents.md'>wiki pages</a> for further help on using the tools.<br>
+<ul><li>Please visit <a href='TableOfContents'>wiki pages</a> for further help on using the tools.<br>
 </li><li>Sample LiDAR Data: To download sample datasets, visit the <a href='http://earthexplorer.usgs.gov/'>USGS</a> or <a href='http://opentopo.sdsc.edu/gridsphere/gridsphere?cid=datasets'>OpenTopography</a> websites.</li></ul>
 
 <b>Bug Report/Feature Request</b>
@@ -28,10 +28,10 @@ BCAL LiDAR Tools are open-source tools for processing, analyzing and visualizing
 <ul><li>BCAL LiDAR Tools were originally developed by David Streutker and are distributed through <a href='http://bcal.boisestate.edu/tools/lidar/'>http://bcal.boisestate.edu/tools/lidar/</a>. BCAL LiDAR Tools have also been used by ITTVis to develop their own proprietary <a href='http://www.exelisvis.com/portals/0/whitepapers/ENVI_LiDAR_WhitePaper.pdf'>LiDAR extension for ENVI</a>.</li></ul>
 
 <b>Request</b>
-<ul><li>BCAL’s LiDAR tools are widely used by a variety of federal and state agencies for research and teaching by several universities throughout the world. If you are using it for research or teaching purpose, we would appreciate if you could send the link to the publication/project or course to nancyglenn@boisestate.edu. We will list them in the <a href='ToolsUsage.md'>wiki page</a>.</li></ul>
+<ul><li>BCAL’s LiDAR tools are widely used by a variety of federal and state agencies for research and teaching by several universities throughout the world. If you are using it for research or teaching purpose, we would appreciate if you could send the link to the publication/project or course to nancyglenn@boisestate.edu. We will list them in the <a href='ToolsUsage'>wiki page</a>.</li></ul>
 
 <b>Development</b>
-<ul><li>BCAL LiDAR Tools are under active development. If you want to contribute in code <a href='DevelopersGuide.md'>development</a>, please feel free to contact us.</li></ul>
+<ul><li>BCAL LiDAR Tools are under active development. If you want to contribute in code <a href='DevelopersGuide'>development</a>, please feel free to contact us.</li></ul>
 
 <h2>Contact Information</h2>
 Department of Geosciences<br>Boise State University  <br>1910 University Drive  <br>                 Boise, Idaho  83725-1535<br> Phone: 208-426-2933<br> Email: nancyglenn@boisestate.edu<br><a href='http://bcal.boisestate.edu/'>http://bcal.boisestate.edu/</a>

@@ -1,6 +1,6 @@
 # Using "Prepare LAS file(s)" #
 
-This tool is meant to add vegetation height information to the LAS file(s) from existing bare-earth digital terrain model. This tool is useful to compute different raster vegetation and bare-earth products, if height filtering is performed using tools other than [BCAL Height Filtering](HeightFiltering.md).
+This tool is meant to add vegetation height information to the LAS file(s) from existing bare-earth digital terrain model. This tool is useful to compute different raster vegetation and bare-earth products, if height filtering is performed using tools other than [BCAL Height Filtering](HeightFiltering).
 
 # Usage: #
 

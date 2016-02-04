@@ -1,6 +1,6 @@
 # Using "Create Bare-earth DEM" #
 
-This tool is meant to create bare-earth raster digital terrain model from [height-filtered](HeightFiltering.md) LAS file(s).
+This tool is meant to create bare-earth raster digital terrain model from [height-filtered](HeightFiltering) LAS file(s).
 
 # Usage: #
 
@@ -22,7 +22,7 @@ This tool is meant to create bare-earth raster digital terrain model from [heigh
   * This tool requires data that are in the LAS format.
   * The DEM is saved as one or more ENVI data files. If a single file is processed, or multiple files mosaicked, the output file is immediately opened in an ENVI display window.
   * If multiple input files are selected, this tool may leave artifacts along the seams of the input files. This is due to processing the input files individually and the resulting lack of points near at the seams.
-  * Tip: If the input files overlap, then the output raster should be seamless. Use the [buffering tool](BufferLAS.md) to create overlapping LAS files.
+  * Tip: If the input files overlap, then the output raster should be seamless. Use the [buffering tool](BufferLAS) to create overlapping LAS files.
   * This tool currently uses simple nearest neighbor-type interpolation, which may not be optimal in some cases.
 
 ![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/DEMLAS.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/DEMLAS.jpg)

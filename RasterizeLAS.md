@@ -24,7 +24,7 @@ This tool is meant to convert LiDAR point data into various raster products.
     * Local Roughness - The roughness (standard deviation) of all elevation points within each pixel after the local slope has been removed (de-trended)
     * Intensity - The mean intensity of all points within each pixel
     * Point Density - The density of all points within each pixel
-  * The following products require the LiDAR data to have been processed through the [height filtering](HeightFiltering.md):
+  * The following products require the LiDAR data to have been processed through the [height filtering](HeightFiltering):
     * Bare Earth Elevation - The minimum bare earth elevation (data elevation minus vegetation height point within each pixel
     * Bare Earth Slope - The average slope of all bare earth elevation points within each pixel
     * Bare Earth Aspect - The aspect of the average slope of all bare earth elevation points within each pixel
@@ -40,7 +40,7 @@ This tool is meant to convert LiDAR point data into various raster products.
   * This tool requires data that are in the LAS format.
   * The raster products are saved as one or more ENVI data files, with each product as an individual band. If a single file is processed, or multiple files mosaicked, the output file is immediately opened in an ENVI display window.
   * If multiple input files are selected, this tool may leave artifacts along the seams of the input files. This is due to processing the input files individually and the resulting lack of points near at the seams.
-  * Tip: If the input files overlap, then the output raster should be seamless. Use the [buffering tool](BufferLAS.md) to create overlapping LAS files.
+  * Tip: If the input files overlap, then the output raster should be seamless. Use the [buffering tool](BufferLAS) to create overlapping LAS files.
   * This tool currently uses simple nearest neighbor-type interpolation, which may not be optimal in some cases.
 
 ![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/RasterScreen.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/RasterScreen.jpg)

@@ -2,7 +2,7 @@
 
 ## Usage: ##
 
-This tool is meant to add embedded projection information to LAS files that are missing it. (To actually reproject the data, use the [reprojection tool](ReprojectLAS.md).)
+This tool is meant to add embedded projection information to LAS files that are missing it. (To actually reproject the data, use the [reprojection tool](ReprojectLAS).)
 
 Select the input file(s).
   * Set the desired projection.

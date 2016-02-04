@@ -1,6 +1,6 @@
 # Using "Vegetation Products" #
 
-This tool is meant to convert LiDAR point data into various raster vegetation products. This tool requires the LiDAR data to have been processed through the [height filtering](HeightFiltering.md).
+This tool is meant to convert LiDAR point data into various raster vegetation products. This tool requires the LiDAR data to have been processed through the [height filtering](HeightFiltering).
 
 # Usage: #
 
@@ -46,7 +46,7 @@ This tool is meant to convert LiDAR point data into various raster vegetation pr
   * This tool requires data that are in the LAS format.
   * The raster products are saved as one or more ENVI data files, with each product as an individual band. If a single file is processed, or multiple files mosaicked, the output file is immediately opened in an ENVI display window.
   * If multiple input files are selected, this tool may leave artifacts along the seams of the input files. This is due to processing the input files individually and the resulting lack of points near at the seams.
-  * Tip: If the input files overlap, then the output raster should be seamless. Use the [buffering tool](BufferLAS.md) to create overlapping LAS files.
+  * Tip: If the input files overlap, then the output raster should be seamless. Use the [buffering tool](BufferLAS) to create overlapping LAS files.
   * This tool currently uses simple nearest neighbor-type interpolation, which may not be optimal in some cases.
   * For detailed description of these vegetation products, refer to:
     * Evans, J., Hudak, A., Faux, R. and Smith, A.M., 2009. [Discrete Return Lidar in Natural Resources: Recommendations for Project Planning, Data Processing, and Deliverables](http://dx.doi.org/10.3390/rs1040776). Remote Sensing, 1(4): 776-794.

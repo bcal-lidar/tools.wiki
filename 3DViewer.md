@@ -22,5 +22,5 @@ This viewer is used to display lidar point data.
   * If the colors are set corresponding to an image ("Style->Surface Color Type->From Image"), the source image must be in the same projection as the lidar data and must completely cover the the geographical extent of the lidar data.
 
 ## Visualization Options: ##
-![http://bcal-lidar-tools.googlecode.com/svn/wiki/images/BCAL_Visualization.jpg](http://bcal-lidar-tools.googlecode.com/svn/wiki/images/BCAL_Visualization.jpg)
-http://bcal-lidar-tools.googlecode.com/svn/wiki/images/BCAL_Viz_Options.JPG
+[[images/BCAL_Visualization.jpg]]
+[[images/BCAL_Viz_Options.jpg]]

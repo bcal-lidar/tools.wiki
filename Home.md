@@ -10,8 +10,7 @@ BCAL LiDAR Tools are open-source tools for processing, analyzing and visualizing
 
 <b>Using the Tools</b>
 
-<ul><li>Please visit <a href='TableOfContents'>wiki pages</a> for further help on using the tools.<br>
-</li><li>Sample LiDAR Data: To download sample datasets, visit the <a href='http://earthexplorer.usgs.gov/'>USGS</a> or <a href='http://opentopo.sdsc.edu/gridsphere/gridsphere?cid=datasets'>OpenTopography</a> websites.</li></ul>
+<ul><li>Sample LiDAR Data: To download sample datasets, visit the <a href='http://earthexplorer.usgs.gov/'>USGS</a> or <a href='http://opentopo.sdsc.edu/gridsphere/gridsphere?cid=datasets'>OpenTopography</a> websites.</li></ul>
 
 <b>Bug Report/Feature Request</b>
 

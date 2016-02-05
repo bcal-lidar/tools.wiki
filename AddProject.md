@@ -12,4 +12,3 @@ Select the input file(s).
 
 This tool requires data that are in the LAS format.
 
-![http://bcal.geology.isu.edu/envihelp/images/SetProjScreen.jpg](http://bcal.geology.isu.edu/envihelp/images/SetProjScreen.jpg)

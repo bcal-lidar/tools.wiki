@@ -17,4 +17,3 @@ This tool is meant to separate one or more data files into a specified number of
   * This tool has been optimized to process very large files. If input data files are found to be too large to otherwise process, this tool may be used to divide them into smaller, more manageable files.
   * This tool can also be used to **merge** multiple LAS files into single or fewer LAS files.
 
-![http://bcal.geology.isu.edu/envihelp/images/TileScreen.jpg](http://bcal.geology.isu.edu/envihelp/images/TileScreen.jpg)

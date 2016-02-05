@@ -14,4 +14,3 @@ This tool is meant to subset LAS format LiDAR data using input coordinates.
   * The subset data are saved to a single file, even if multiple input files are selected.
   * Because the data are saved to a single file, this tool can also be used to combine multiple LAS files. Simply leave the geographic extents as the default values.
 
-![http://bcal.geology.isu.edu/envihelp/images/SubsetCoordsScreen.jpg](http://bcal.geology.isu.edu/envihelp/images/SubsetCoordsScreen.jpg)

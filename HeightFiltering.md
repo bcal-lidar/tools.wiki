@@ -21,7 +21,7 @@ This tool is meant to filter LiDAR data into ground and vegetation classes, and 
   * This tool is not intended to filter buildings or other large structures.
   * The tool may not do very well calculating height values near the edges of the data files. This is due to processing files individually and the resulting lack of points near the edges.
   * For more information on the filtering algorithm, see:
-    * [Streutker, D. and Glenn, N., 2006. LiDAR measurement of sagebrush steppe vegetation heights. Remote Sensing of Environment, 102, 135-145.](http://bcal.geology.isu.edu/manuscripts/Streutker_2006_RSE.pdf)
+    * [Streutker, D. and Glenn, N., 2006. LiDAR measurement of sagebrush steppe vegetation heights. Remote Sensing of Environment, 102, 135-145.](http://bcal.boisestate.edu/manuscripts/Streutker_2006_RSE.pdf)
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=CdQszsR8vfo'
 target='_blank'><img src='http://img.youtube.com/vi/CdQszsR8vfo/0.jpg'

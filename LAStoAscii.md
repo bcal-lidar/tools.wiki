@@ -17,6 +17,6 @@ This tool is meant to convert one or more LAS format data files to text (ascii) 
   * ‘All available fields’ includes the following items from the [LAS Version 1.2 Specification](http://www.asprs.org/society/committees/standards/lidar_exchange_format.html): X (X\_Easting), Y (Y\_Northing), Z (Z\_Elevation), Intensity (Intensity), Return Number (nReturn), Classification (Class), Scan Angle Rank (Angle), User Data (User), Point Source ID (Source), Red, Green, Blue, and GPS Time (GPS\_Time)
   * If the LiDAR data have been processed through the BCAL height filtering algorithm, these results will be stored in the Classification and Point Source ID fields. The Classification field will distinguish ground and vegetation returns (0 = never classified, 1 = unclassified (errors), 2 = ground and 3 = vegetation). The Point Source ID field will contain the vegetation heights (usually in cm). Errors and unclassified points will have a height value of 65535.
   * For more information on this tool, please refer to:
-    * Ehinger, S. 2010. [Design, development, and application of LiDAR data processing tools](http://bcal.boisestate.edu/manuscripts/Streutker_2006_RSE.pdf). Masters Thesis. Idaho State University, Department of Geosciences.
+    * Ehinger, S. 2010. [Design, development, and application of LiDAR data processing tools](http://bcal.boisestate.edu/docs/Ehinger_thesis_0629_Final.pdf). Masters Thesis. Idaho State University, Department of Geosciences.
 
 [[images/LASScreen.jpg]]

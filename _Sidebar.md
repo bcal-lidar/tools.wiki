@@ -1,9 +1,9 @@
-+[Home](https://github.com/bcal-lidar/tools/wiki)  
-+[Installation Instructions](https://github.com/bcal-lidar/tools/wiki/Installation)  
-+[Processing Guide](https://github.com/bcal-lidar/tools/wiki/ProcessingGuide)  
-+[Tools Overview](https://github.com/bcal-lidar/tools/wiki/ToolsOverview)   
-+Las File Utilities  
- -[Get LAS Header Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
++ [Home](https://github.com/bcal-lidar/tools/wiki)  
++ [Installation Instructions](https://github.com/bcal-lidar/tools/wiki/Installation)  
++ [Processing Guide](https://github.com/bcal-lidar/tools/wiki/ProcessingGuide)  
++ [Tools Overview](https://github.com/bcal-lidar/tools/wiki/ToolsOverview)   
++ Las File Utilities  
+   - [Get LAS Header Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
 [Get LAS Data Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
 [Add Projection to LAS File(s)](https://github.com/bcal-lidar/tools/wiki/AddProject)  
 [Reproject LAS File(s)](https://github.com/bcal-lidar/tools/wiki/ReprojectLAS)  

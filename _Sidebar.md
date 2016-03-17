@@ -3,9 +3,9 @@
 [Processing Guide](https://github.com/bcal-lidar/tools/wiki/ProcessingGuide)  
 [Tools Overview](https://github.com/bcal-lidar/tools/wiki/ToolsOverview)   
 Las File Utilities  
-         [Get LAS Header Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
-         [Get LAS Data Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
-          [Add Projection to LAS File(s)](https://github.com/bcal-lidar/tools/wiki/AddProject)  
+         *[Get LAS Header Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
+         *[Get LAS Data Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
+         *[Add Projection to LAS File(s)](https://github.com/bcal-lidar/tools/wiki/AddProject)  
 *[Reproject LAS File(s)](https://github.com/bcal-lidar/tools/wiki/ReprojectLAS)  
 *[Convert Ascii Data to LAS](https://github.com/bcal-lidar/tools/wiki/AsciiToLAS)  
 *[Convert LAS Data to Ascii/Shapefile](https://github.com/bcal-lidar/tools/wiki/LAStoAscii)  

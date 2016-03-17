@@ -4,11 +4,13 @@ BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing
 
 <b>Tool Overview</b>
 
-[LAS Data Preparation](http://en.wikipedia.org/wiki/LIDAR)
+[Las Data Preparation](http://en.wikipedia.org/wiki/LIDAR)
 
 [Height Filtering](http://en.wikipedia.org/wiki/LIDAR)
 
 [Rasterization](http://en.wikipedia.org/wiki/LIDAR)
+
+[Miscellanious Las Functions]
 
 **Installation Instructions**
 

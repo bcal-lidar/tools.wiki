@@ -15,7 +15,15 @@
    - [Reclassify LAS File(s)](https://github.com/bcal-lidar/tools/wiki/ReclassifyLAS)  
    - [Decimate LAS File(s)](https://github.com/bcal-lidar/tools/wiki/DecimateLAS)  
    - [Subset LAS Files(s)](https://github.com/bcal-lidar/tools/wiki/SubsetLAS)  
-+ [Preform Height Filtering](
-+ [Create Bare-earth DEM](
++ [Preform Height Filtering](https://github.com/bcal-lidar/tools/wiki/HeightFiltering)  
++ [Create Bare-earth DEM](https://github.com/bcal-lidar/tools/wiki/BareDEM)  
 + Create Raster Products
-   - [Create Topographic Products (Bare-earth)](
+   - [Create Topographic Products (Bare-earth)](https://github.com/bcal-lidar/tools/wiki/TopoBare)  
+   - [Create Topographic Products (All returns)](https://github.com/bcal-lidar/tools/wiki/TopoAll)  
+   - [Create Vegetation Products](https://github.com/bcal-lidar/tools/wiki/VegProducts)  
+   - [Create Intensity Products](https://github.com/bcal-lidar/tools/wiki/IntensityProducts)  
+   - [Prepare LAS file(s)](https://github.com/bcal-lidar/tools/wiki/PrepareLAS)  
++ [Rasterize Lidar Data (Legacy)](https://github.com/bcal-lidar/tools/wiki/RasterizeLAS)
++ [Create Vegetation Height Groups](https://github.com/bcal-lidar/tools/wiki/HeightGroups)  
++ [Create Elevation Profile(s)](https://github.com/bcal-lidar/tools/wiki/ProfileLAS)  
++ [3D Lidar Viewer](https://github.com/bcal-lidar/tools/wiki/3DViewer)  

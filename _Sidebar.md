@@ -3,7 +3,7 @@
 [Processing Guide](https://github.com/bcal-lidar/tools/wiki/ProcessingGuide)  
 [Tools Overview](https://github.com/bcal-lidar/tools/wiki/ToolsOverview)   
 Las File Utilities  
-1.    [Get LAS Header Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
+>[Get LAS Header Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
 [Get LAS Data Info](https://github.com/bcal-lidar/tools/wiki/LASFileInfo)  
 [Add Projection to LAS File(s)](https://github.com/bcal-lidar/tools/wiki/AddProject)  
 [Reproject LAS File(s)](https://github.com/bcal-lidar/tools/wiki/ReprojectLAS)  
@@ -14,4 +14,4 @@ Las File Utilities
 [Tile LAS File(s)](https://github.com/bcal-lidar/tools/wiki/TileLAS)  
 [Reclassify LAS File(s)](https://github.com/bcal-lidar/tools/wiki/ReclassifyLAS)  
 [Decimate LAS File(s)](https://github.com/bcal-lidar/tools/wiki/DecimateLAS)  
-[Subset LAS Files(s)](https://github.com/bcal-lidar/tools/wiki/SubsetLAS)  
+<[Subset LAS Files(s)](https://github.com/bcal-lidar/tools/wiki/SubsetLAS)  

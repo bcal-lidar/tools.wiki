@@ -2,15 +2,17 @@
 
 BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing [Lidar](http://en.wikipedia.org/wiki/LIDAR) data. They are written in [IDL](http://www.exelisvis.com/ProductsServices/IDL.aspx) programming language. The tools can currently process Lidar data up to [LAS 1.2 format](http://www.asprs.org/Committee-General/LASer-LAS-File-Format-Exchange-Activities.html).
 
+<b>Tool Overview</b>
+
 **Installation Instructions**
 
   * Follow the [installation instructions here](Installation). Version 2.x.x can be run with free [IDL Virtual Machine](http://www.exelisvis.com/Support/HelpArticlesDetail/TabId/219/ArtMID/900/ArticleID/12395/The-IDL-Virtual-Machine.aspx), and does not need ENVI software.
 
 [[images/ViewerScreen.jpg]]
 
-<b>Description of Tools</b>
 
-The
+
+
 <b>Using the Tools</b>
 
 <ul><li>Sample Lidar Data: To download sample datasets, visit the <a href='http://earthexplorer.usgs.gov/'>USGS</a> or <a href='http://opentopo.sdsc.edu/gridsphere/gridsphere?cid=datasets'>OpenTopography</a> websites.</li></ul>

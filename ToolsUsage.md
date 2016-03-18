@@ -8,7 +8,7 @@ This section lists scientific papers that reported using BCAL LiDAR Tools for th
 
   * Arrowsmith, J. R., Glenn, N., Crosby, C. J., & Cowgill, E. Arrowsmith blog.
 
-  * Arrowsmith, J. R., Glenn, N., Crosby, C. J., & Cowgill, E. (2008, August). Current capabilities and community needs for software tools and educational resources for use with LiDAR high resolution topography data. In Proceedings of the OpenTopography Meeting held in San Diego, California, on August (Vol. 8, p. 2008).
+  * Arrowsmith, J. R., Glenn, N., Crosby, C. J., & Cowgill, E. (2008, August). Current capabilities and community needs for software tools and educational resources for use with LiDAR high resolution topography data. In Proceedings of the Open Topography Meeting held in San Diego, California, on August (Vol. 8, p. 2008).
 
   * Barber, K., Langdon, P., & Blundell, A. (2008).  Dating the Glen Garry Tephra: A widespread late- Holocene marker horizon in the peatlands of northern Britain, The Holocene, 18(1), 31-43.
 
@@ -68,7 +68,7 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
 
   * Magarick, J. F. (2013). Improving Vegetation and Background Discrimination from Hyperspectral Imaging (HSI) and Light Detection and Ranging (LiDAR) Fusion Using an Added Shortwave Infrared (SWIR) HSI Component (Doctoral dissertation).
 
-  * Mariappan, M., Krishnan, V., Murugaiya, R., & Kolanuvada, S. R. (2015). URBAN FOREST CANOPY EXTRACTION USING LIDAR DATA.Environmental Engineering & Management Journal (EEMJ), 14(10).
+  * Mariappan, M., Krishnan, V., Murugaiya, R., & Kolanuvada, S. R. (2015). URBAN FOREST CANOPY EXTRACTION USING LIDAR DATA. Environmental Engineering & Management Journal (EEMJ), 14(10).
 
   * Marshall, H., Marks, D. G., Winstral, A. H., Shrestha, R., & Hudak, A. T. (2010, December). Estimating SWE distribution with a combination of ground-based radar measurements, modeling and remote sensing. In AGU Fall Meeting Abstracts (Vol. 1, p. 01).
 
@@ -94,7 +94,7 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
 
   * Osborne, P. E., Milton, E. J., & Leitão, P. J. NERC GEOPHYSICAL EQUIPMENT FACILITY.
 
-  * Passalacqua, P., Belmont, P., Staley, D., Simley, J., Arrowsmith, J.R., et al..(2015). Analyzing high resolution topography for advancing the understanding of mass and energy transfer through landscapes: A review.Earth-Science Reviews, Elsevier, 148, pp.174-193.
+  * Passalacqua, P., Belmont, P., Staley, D., Simley, J., Arrowsmith, J.R., et al..(2015). Analyzing high resolution topography for advancing the understanding of mass and energy transfer through landscapes: A review. Earth-Science Reviews, Elsevier, 148, pp.174-193.
 
   * Rozar, E. J. (2015). Defining Antecedent Topography at Coral Pink Sand Dunes, Kane County, Utah: The Influence of Structural Controls on Dune-field Boundary Conditions and Holocene Landscape Evolution (Doctoral dissertation, Boise State University).
 

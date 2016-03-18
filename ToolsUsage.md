@@ -76,7 +76,7 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
 
   * Mitchell, J. J., Glenn, N. F., Sankey, T. T., Derryberry, D. R., Anderson, M. O., & Hruska, R. C. (2011). Small-footprint LiDAR estimations of sagebrush canopy characteristics. Photogrammetric Engineering & Remote Sensing,77(5), 521-530.
 
-  *Mitchell, J. J., Shrestha, R., Spaete, L. P., & Glenn, N. F. (2015). Combining airborne hyperspectral and LiDAR data across local sites for upscaling shrubland structural information: Lessons for HyspIRI. Remote Sensing of Environment, 167, 98-110.
+  * Mitchell, J. J., Shrestha, R., Spaete, L. P., & Glenn, N. F. (2015). Combining airborne hyperspectral and LiDAR data across local sites for upscaling shrubland structural information: Lessons for HyspIRI. Remote Sensing of Environment, 167, 98-110.
 
   * Mitchell, J., Shrestha, R., Spaete, L., & Glenn, N. F. Combined airborne LiDAR and spectral satellite data for three-dimensional fuels mapping in sagebrush-steppe.
 

@@ -2,8 +2,7 @@
 
 This section lists scientific papers that reported using BCAL LiDAR Tools for their LiDAR data processing and analysis.
 
-  * Streutker, D. and Glenn, N., 2006. [LiDAR measurement of sagebrush steppe vegetation heights](http://bcal.boisestate.edu/manuscripts/Streutker_2006_RSE.pdf). Remote Sensing of Environment, 102, 135-145.
-
+  * Streutker, D. and Glenn, N., 2006. [LiDAR measurement of sagebrush steppe vegetation heights](http://bcal.boisestate.edu/manuscripts/Streutker_2006_RSE.pdf). Remote Sensing of Environment, 102, 135-145.  
   * Long, B., Cottin, A., Collin, A., 2007. [What optech's bathymetric LiDAR sees underwater](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=04423518). Geoscience and Remote Sensing Symposium, 2007. IGARSS 2007. pp. 3170-3173.
 
   * West, M.S., Resmini, R.G., 2009. [Hyperspectral imagery and LiDAR for geological analysis of Cuprite, Nevada](http://proceedings.spiedigitallibrary.org/proceeding.aspx?articleid=778681). Proc. SPIE 7334, Algorithms and Technologies for Multispectral, Hyperspectral, and Ultraspectral Imagery XV, 73341C (April 27, 2009); doi:10.1117/12.819315.

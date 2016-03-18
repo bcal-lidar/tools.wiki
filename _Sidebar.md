@@ -1,7 +1,8 @@
 + [Home](https://github.com/bcal-lidar/tools/wiki)  
 + [Installation Instructions](https://github.com/bcal-lidar/tools/wiki/Installation)  
 + [Processing Guide](https://github.com/bcal-lidar/tools/wiki/ProcessingGuide)  
-+ [Tools Overview](https://github.com/bcal-lidar/tools/wiki/ToolsOverview)   
++ [Tools Overview](https://github.com/bcal-lidar/tools/wiki/ToolsOverview) 
++ [How to Cite](https://github.com/bcal-lidar/tools/wiki/Citation)    
 + [Preform Height Filtering](https://github.com/bcal-lidar/tools/wiki/HeightFiltering)  
 + Create Raster Products
    - [Create Bare-earth DEM](https://github.com/bcal-lidar/tools/wiki/BareDEM)  

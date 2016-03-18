@@ -18,7 +18,7 @@ This section lists scientific papers that reported using BCAL LiDAR Tools for th
 
   * Bunting, P., Armston, J., Clewley, D., & Lucas, R. M. (2013). Sorted pulse data (SPD) library—Part II: A processing framework for LiDAR data from pulsed laser systems in terrestrial environments. Computers & Geosciences,56, 207-215.
 
-  *Chasmerc, K. Y. JAJ Bernia, N. Kljunb, E. Van Gorsela, V. Haverda, R. LEUNINGa, A. Cabello-Leblica, A. Helda, C. 
+  * Chasmerc, K. Y. JAJ Bernia, N. Kljunb, E. Van Gorsela, V. Haverda, R. LEUNINGa, A. Cabello-Leblica, A. Helda, C. 
 Hopkinsonc, L. COSTA, E. D. M., & SEMICLASSICO, Q. E. UNIVERSIDADE FEDERAL DE ALFENAS.
 DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL LÁSER ESCÁNER TERRESTRES, EL CASO DE VILA VELLA EN.
 

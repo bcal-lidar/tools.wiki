@@ -32,7 +32,7 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
 
   * Glenn, N.F., Spaete, L.P., Sankey, T.T., Derryberry, D.R., Hardegree, S.P., Mitchell, J.J., 2011. Errors in LiDAR-derived shrub height and crown area on sloped terrain, Journal of Arid Environments, 75 (4), 377-382.
 
-  * Glenna, N., Mitchella, J., Spaetea, L., Sankeya, T., Shresthaa, R., & Hardegreeb, S. Modeling Semiarid Low-Height Vegetation with Airborne LiDAR. International Journal of Remote Sensing, 30, 23.
+  * Glenn, N., Mitchella, J., Spaetea, L., Sankeya, T., Shresthaa, R., & Hardegreeb, S. Modeling Semiarid Low-Height Vegetation with Airborne LiDAR. International Journal of Remote Sensing, 30, 23.
 
   * Gould, S. B., Glenn, N. F., Sankey, T. T., & McNamara, J. P. (2013). Influence of a dense, low-height shrub species on the accuracy of a LiDAR-derived DEM. Photogrammetric Engineering & Remote Sensing, 79(5), 421-431.
 

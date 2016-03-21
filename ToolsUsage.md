@@ -6,8 +6,6 @@ This section lists scientific papers that reported using BCAL LiDAR Tools for th
 
   * Anderson, D. L., & Ames, D. P. (2011). A method for extracting stream channel flow paths from LiDAR point cloud data. Journal of Spatial Hydrology, 11(1).
 
-  * Arrowsmith, J. R., Glenn, N., Crosby, C. J., & Cowgill, E. Arrowsmith blog.
-
   * Arrowsmith, J. R., Glenn, N., Crosby, C. J., & Cowgill, E. (2008, August). Current capabilities and community needs for software tools and educational resources for use with LiDAR high resolution topography data. In Proceedings of the Open Topography Meeting held in San Diego, California, on August (Vol. 8, p. 2008).
 
   * Barber, K., Langdon, P., & Blundell, A. (2008).  Dating the Glen Garry Tephra: A widespread late- Holocene marker horizon in the peatlands of northern Britain, The Holocene, 18(1), 31-43.

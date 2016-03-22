@@ -41,4 +41,4 @@ BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing
 <ul><li>BCAL LiDAR Tools are under active development. If you want to contribute in code <a href='DevelopersGuide'>development</a>, please feel free to contact us.</li></ul>
 
 <h2>Contact Information</h2>
-Department of Geosciences<br>Boise State University  <br>1910 University Drive  <br>                 Boise, Idaho  83725-1535<br> Phone: 208-426-2933<br> Email: nancyglenn@boisestate.edu<br><a href='http://bcal.boisestate.edu/'>http://bcal.boisestate.edu/</a>
+Department of Geosciences<br>Boise State University  <br>1910 University Drive  <br>                 Boise, Idaho  83725-1535<br> Phone: 208-426-2933<br> Email: bcal@boisestate.edu<a href='http://bcal.boisestate.edu/'>http://bcal.boisestate.edu/</a>

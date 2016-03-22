@@ -1,6 +1,6 @@
 # Scientific Publications #
 
-This section lists scientific papers that reported using BCAL LiDAR Tools for their LiDAR data processing and analysis.
+This section lists scientific papers that reported using BCAL Lidar Tools for their lidar data processing and analysis.
 
   * Alam, M. M., Strandgard, M. N., Brown, M. W., & Fox, J. C. (2012). Improving the productivity of mechanised harvesting systems using remote sensing. Australian forestry, 75(4), 238-245.
 
@@ -19,10 +19,6 @@ This section lists scientific papers that reported using BCAL LiDAR Tools for th
   * Chasmerc, K. Y. JAJ Bernia, N. Kljunb, E. Van Gorsela, V. Haverda, R. LEUNINGa, A. Cabello-Leblica, A. Helda, C. 
 Hopkinsonc, L. COSTA, E. D. M., & SEMICLASSICO, Q. E. UNIVERSIDADE FEDERAL DE ALFENAS.
 DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL LÁSER ESCÁNER TERRESTRES, EL CASO DE VILA VELLA EN.
-
-  * Dhakal, S., Li, A., Spaete, L., Shinneman, D., Arkle, R., Pilliod, D., ... & Glenn, N. F. Estimating Aboveground Biomass of Sagebrush Using Airborne Laser Scanning and Random Forest Regression.
-
-  * Dhakal, S., Li, A., Spaete, L., Shinneman, D., Arkle, R., Pilliod, D., ... & Glenn, N. F. Using Multispectral Imagery, LiDAR and Field Measurements to Scale up Aboveground Biomass in the Sagebrush-Steppe, Morley Nelson Snake River Birds of Prey National Conservation Area.
 
   * Filippi, A. M., Güneralp, İ., & Randall, J. (2014). Hyperspectral remote sensing of aboveground biomass on a river meander bend using multivariate adaptive regression splines and stochastic gradient boosting. Remote Sensing Letters, 5(5), 432-441.
 
@@ -62,7 +58,7 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
 
   * Li, A., Glenn, N. F., Olsoy, P. J., Mitchell, J. J., & Shrestha, R. (2015). Aboveground biomass estimates of sagebrush using terrestrial and airborne LiDAR data in a dryland ecosystem. Agricultural and Forest Meteorology,213, 138-147.
 
-  * Long, B., Cottin, A., & Collin, A. (2007, July). What Optech’s bathymetric LiDAR sees underwater. In Geoscience and Remote Sensing Symposium, 2007. IGARSS 2007. IEEE International (pp. 3170-3173). IEEE.
+  * Long, B., Cottin, A., & Collin, A. (2007, July). What Optech’s bathymetric LiDAR sees underwater. In Geoscience and Remote Sensing Symposium, 2007. IGARSS 2007. IEEE International (pp. 3170-3173). 
 
   * Magarick, J. F. (2013). Improving Vegetation and Background Discrimination from Hyperspectral Imaging (HSI) and Light Detection and Ranging (LiDAR) Fusion Using an Added Shortwave Infrared (SWIR) HSI Component (Doctoral dissertation).
 
@@ -82,7 +78,7 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
 
   * Montealegre, A. L., Lamelas, M. T., Tanase, M. A., & de la Riva, J. (2014). Forest fire severity assessment using ALS data in a Mediterranean environment. Remote Sensing, 6(5), 4240-4265.
 
-  * Murgoitio, J. J. (2012). Visibility modeling with LiDAR derived forest variables (Doctoral dissertation, Idaho State University).
+  * Murgoitio, J. J. (2012). Visibility modeling with LiDAR derived forest variables (M.S. thesis, Idaho State University).
 
   * Murgoitio, J., Shrestha, R., Glenn, N., & Spaete, L. (2014). Airborne LiDAR and terrestrial laser scanning derived vegetation obstruction factors for visibility models. Transactions in GIS, 18(1), 147-160.
 
@@ -94,7 +90,7 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
 
   * Passalacqua, P., Belmont, P., Staley, D., Simley, J., Arrowsmith, J.R., et al..(2015). Analyzing high resolution topography for advancing the understanding of mass and energy transfer through landscapes: A review. Earth-Science Reviews, Elsevier, 148, pp.174-193.
 
-  * Rozar, E. J. (2015). Defining Antecedent Topography at Coral Pink Sand Dunes, Kane County, Utah: The Influence of Structural Controls on Dune-field Boundary Conditions and Holocene Landscape Evolution (Doctoral dissertation, Boise State University).
+  * Rozar, E. J. (2015). Defining Antecedent Topography at Coral Pink Sand Dunes, Kane County, Utah: The Influence of Structural Controls on Dune-field Boundary Conditions and Holocene Landscape Evolution (M.S. thesis, Boise State University).
 
   * Samberg, A. (2007). An implementation of the ASPRS LAS standard. InISPRS Workshop on Laser Scanning and SilviLaser (pp. 363-372).
 
@@ -113,7 +109,8 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
   * Sankey, J. B., Ravi, S., Wallace, C. S., Webb, R. H., & Huxman, T. E. (2012). Quantifying soil surface change in degraded drylands: Shrub encroachment and effects of fire and vegetation removal in a desert grassland. Journal of Geophysical Research: Biogeosciences, 117(G2).
 
   * Schmid, T., Rodríguez-Rastrero, M., Escribano, P., Palacios-Orueta, A., Ben-Dor, E., Plaza, A., ... & Pelayo, M. Characterization of Soil Erosion Indicators Using Hyperspectral Data From a Mediterranean Rainfed Cultivated Region.
-Shallcross, A. T. (2012). LiDAR investigations of snow distribution in mountainous terrain (Doctoral dissertation, Boise State University).
+
+  * Shallcross, A. T. (2012). LiDAR investigations of snow distribution in mountainous terrain (M.S. thesis, Boise State University).
 
   * Singh, K. K., Chen, G., McCarter, J. B., & Meentemeyer, R. K. (2015). Effects of LiDAR point density and landscape context on estimates of urban forest biomass. ISPRS Journal of Photogrammetry and Remote Sensing,101, 310-322.
 
@@ -130,7 +127,8 @@ Shallcross, A. T. (2012). LiDAR investigations of snow distribution in mountaino
   * Tinkham, W. T., Huang, H., Smith, A., Shrestha, R., Falkowski, M. J., Hudak, A. T., ... & Marks, D. G. (2011). A comparison of two open source LiDAR surface classification algorithms. Remote Sensing, 3(3), 638-649.
 
   * Tinkham, W. T., Smith, A. M., Marshall, H. P., Link, T. E., Falkowski, M. J., & Winstral, A. H. (2014). Quantifying spatial distribution of snow depth errors from LiDAR using Random Forest. Remote Sensing of Environment, 141, 105-115.
-Wanner, X. (2013). Analyse de la qualité des MNT issus de vols LiDAR en forêt de montagne (Doctoral dissertation, INSA de Strasbourg).
+
+  * Wanner, X. (2013). Analyse de la qualité des MNT issus de vols LiDAR en forêt de montagne (Doctoral dissertation, INSA de Strasbourg).
 
   * West, M.S., Resmini, R.G., 2009. Hyperspectral imagery and LiDAR for geological analysis of Cuprite, Nevada. Proc. SPIE 7334, Algorithms and Technologies for Multispectral, Hyperspectral, and Ultraspectral Imagery XV, 73341C (April 27, 2009); doi:10.1117/12.819315.
 
@@ -142,7 +140,7 @@ Wanner, X. (2013). Analyse de la qualité des MNT issus de vols LiDAR en forêt 
 
   * Yun, Y., and Ying, L., 2009. A Novel Deformable Model for Urban Vegetation Detection Using LiDAR Data. 2nd International Congress on Image and Signal Processing, 2009. CISP '09. pp. 1-5.
 
-  * Yazdanpour, C. S. (2015). Tools for Interpreting LiDAR Point Clouds. 
+
 
 
 

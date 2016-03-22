@@ -1,6 +1,6 @@
 # BCAL Lidar Tools #
 
-BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing [Lidar](http://en.wikipedia.org/wiki/LIDAR) data. They are written in [IDL](http://www.exelisvis.com/ProductsServices/IDL.aspx) programming language. The tools can currently process Lidar data up to [LAS 1.2 format](http://www.asprs.org/Committee-General/LASer-LAS-File-Format-Exchange-Activities.html).
+BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing [lidar](http://en.wikipedia.org/wiki/LIDAR) data. They are written in [IDL](http://www.exelisvis.com/ProductsServices/IDL.aspx) programming language. The tools can currently process Lidar data up to [LAS 1.2 format](http://www.asprs.org/Committee-General/LASer-LAS-File-Format-Exchange-Activities.html).
 
 **Download Compiled Version**  
   

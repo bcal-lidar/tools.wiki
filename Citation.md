@@ -1,5 +1,3 @@
-#citation Citation of the software
-
 # Software Citation #
 
 ### Citation for main software ###

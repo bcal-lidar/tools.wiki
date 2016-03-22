@@ -2,7 +2,7 @@
 
 This section lists scientific papers that reported using BCAL Lidar Tools for their lidar data processing and analysis. If you have used BCAL Lidar Tools for your research, please kindly send the publication link to bcal@boisestate.edu. 
 
-In addition to the below, a list of BCAL publications is available at [http://bcal.boisestate.edu/research/publications/](http://bcal.boisestate.edu/research/publications/).
+In addition to the below, a list of BCAL publications is available here: [http://bcal.boisestate.edu/research/publications/](http://bcal.boisestate.edu/research/publications/).
 
   * Alam, M. M., Strandgard, M. N., Brown, M. W., & Fox, J. C. (2012). Improving the productivity of mechanised harvesting systems using remote sensing. Australian forestry, 75(4), 238-245.
 

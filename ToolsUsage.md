@@ -1,6 +1,8 @@
 # Scientific Publications #
 
-This section lists scientific papers that reported using BCAL Lidar Tools for their lidar data processing and analysis.
+This section lists scientific papers that reported using BCAL Lidar Tools for their lidar data processing and analysis. If you have used BCAL Lidar Tools for your research, please kindly send the publication link to bcal@boisestate.edu. 
+
+In addition to the below, a list of BCAL publications is available at [http://bcal.boisestate.edu/research/publications/](http://bcal.boisestate.edu/research/publications/).
 
   * Alam, M. M., Strandgard, M. N., Brown, M. W., & Fox, J. C. (2012). Improving the productivity of mechanised harvesting systems using remote sensing. Australian forestry, 75(4), 238-245.
 
@@ -139,13 +141,3 @@ DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL
   * Yang, Y., & Lin, Y. (2009, October). A novel deformable model for urban vegetation detection using LiDAR data. In Image and Signal Processing, 2009. CISP'09. 2nd International Congress on (pp. 1-5). IEEE.
 
   * Yun, Y., and Ying, L., 2009. A Novel Deformable Model for Urban Vegetation Detection Using LiDAR Data. 2nd International Congress on Image and Signal Processing, 2009. CISP '09. pp. 1-5.
-
-
-
-
-
-
-
-
-### Notes ###
-Because most of publications from BCAL use the LiDAR tools, only those papers that describe or test algorithms used in the tools are listed. If you have used BCAL LiDAR Tools for your research, please send the publication link to nancyglenn@boisestate.edu. A list of BCAL publications is available at [http://bcal.boisestate.edu/research/publications/](http://bcal.boisestate.edu/research/publications/).

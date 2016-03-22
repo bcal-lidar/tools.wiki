@@ -6,3 +6,6 @@ BCAL Lidar Tools ver X.X.X. Boise State University, Department of Geosciences, 1
 
 ### Citation for specific tools ###
   * [Height Filtering](HeightFiltering): Streutker, D. and Glenn, N., 2006. LiDAR measurement of sagebrush steppe vegetation heights. Remote Sensing of Environment, 102, 135-145.
+
+### See here for other publications which have used BCAL Lidar Tools ###
+https://github.com/bcal-lidar/tools/wiki/ToolsUsage

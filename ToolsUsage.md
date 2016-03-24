@@ -4,7 +4,7 @@ This section lists scientific papers that reported using BCAL Lidar Tools for th
 
 In addition to the below, a list of BCAL publications is available here: [http://bcal.boisestate.edu/research/publications/](http://bcal.boisestate.edu/research/publications/).
 
-  * Alam, M. M., Strandgard, M. N., Brown, M. W., & Fox, J. C. (2012). Improving the productivity of mechanised harvesting systems using remote sensing. Australian forestry, 75(4), 238-245.
+  *Alam, M. M., Strandgard, M. N., Brown, M. W., & Fox, J. C. (2012). Improving the productivity of mechanised harvesting systems using remote sensing. Australian forestry, 75(4), 238-245.
 
   * Anderson, D. L., & Ames, D. P. (2011). A method for extracting stream channel flow paths from LiDAR point cloud data. Journal of Spatial Hydrology, 11(1).
 

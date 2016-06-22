@@ -6,7 +6,7 @@ BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing
   
 [LiDARTools-1.5.3-envi5x_classic](http://bcal.boisestate.edu/?wpdmdl=1346)  
 [LiDARTools-1.5.3-envi5x](http://bcal.boisestate.edu/?wpdmdl=13442)  
-[LiDARTools_2.x.x-dev11-idl_vm](http://bcal.boisestate.edu/?wpdmdl=13422) 
+[LiDARTools_2.x.x-dev11-idl_vm](http://bcal.boisestate.edu/?wpdmdl=13422) ##No Longer Supported
 
 **Installation Instructions**
 

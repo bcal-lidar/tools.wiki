@@ -1,16 +1,16 @@
 # BCAL Lidar Tools #
 
-BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing [lidar](http://en.wikipedia.org/wiki/LIDAR) data. They are written in [IDL](http://www.exelisvis.com/ProductsServices/IDL.aspx) programming language. The tools can currently process lidar data up to [LAS 1.2 format](http://www.asprs.org/Committee-General/LASer-LAS-File-Format-Exchange-Activities.html).
+BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing [lidar](http://en.wikipedia.org/wiki/LIDAR) data. They are written in the [IDL](http://www.exelisvis.com/ProductsServices/IDL.aspx) programming language. The tools can currently process lidar data up to [LAS 1.2 format](http://www.asprs.org/Committee-General/LASer-LAS-File-Format-Exchange-Activities.html).
 
 **Download Compiled Version**  
   
 [LiDARTools_envi5.2_classic](http://bcal.boisestate.edu/?wpdmdl=23172)  
 [LiDARTools_envi5.3_classic](http://bcal.boisestate.edu/?wpdmdl=23192)  
-**No Longer Supported** [LiDARTools_2.x.x-dev11-idl_vm](http://bcal.boisestate.edu/?wpdmdl=13422) 
+**We no longer support the IDL Virtual Machine version of our tools** [LiDARTools_2.x.x-dev11-idl_vm](http://bcal.boisestate.edu/?wpdmdl=13422) 
 
 **Installation Instructions**
 
-  * Follow the [installation instructions here](Installation). Version 2.x.x can be run with free [IDL Virtual Machine](http://www.exelisvis.com/Support/HelpArticlesDetail/TabId/219/ArtMID/900/ArticleID/12395/The-IDL-Virtual-Machine.aspx), and does not need ENVI software.
+  * Follow the [installation instructions here](Installation). 
 
 [[images/ViewerScreen.jpg]]
 

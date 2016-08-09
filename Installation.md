@@ -10,5 +10,5 @@
   1. Start ENVI
   2. The tools will appear within the 'Extensions' menu
 
-[[images/MenuBarScreen.jpg]]
+[[images/ENVI53.jpg]]
 [[images/bcal_tools_envi5.jpg]]

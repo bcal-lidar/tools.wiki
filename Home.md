@@ -30,7 +30,7 @@ BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing
 
 <b>Bug Report/Feature Request</b>
 
-<ul><li>If you have found a bug or issue with the tools, or would like to request a new feature to be added to the tool, please submit an issue or feature request in the <a href='http://code.google.com/p/bcal-lidar-tools/issues/list'>issue tracking system</a>.</li></ul>
+<ul><li>If you have found a bug or issue with the tools, or would like to request a new feature to be added to the tool, please submit an issue or feature request in the <a href='https://github.com/bcal-lidar/tools/issues'>issue tracking system</a>.</li></ul>
 
 <b>Earlier versions</b>
 <ul><li>BCAL Lidar Tools were originally developed by Dr. David Streutker and are distributed through <a href='http://bcal.boisestate.edu/tools/lidar/'>http://bcal.boisestate.edu/tools/lidar/</a>. BCAL Lidar Tools have also been used by Harris Geospatial Solutions (formerly Exelis and ITTVis) to develop their own proprietary lidar extension for ENVI</a>.</li></ul>

@@ -1,11 +1,12 @@
 # BCAL Lidar Tools #
 
-BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing [lidar](http://en.wikipedia.org/wiki/LIDAR) data. They are written in the [IDL](http://www.exelisvis.com/ProductsServices/IDL.aspx) programming language. The tools can currently process lidar data up to [LAS 1.2 format](http://www.asprs.org/Committee-General/LASer-LAS-File-Format-Exchange-Activities.html).
+BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing [lidar](http://en.wikipedia.org/wiki/LIDAR) data. They are written in the [IDL](http://www.exelisvis.com/ProductsServices/IDL.aspx) programming language. The tools can currently process lidar data up to [LAS 1.3 format](http://www.asprs.org/Committee-General/LASer-LAS-File-Format-Exchange-Activities.html).
 
 **Download Compiled Version**  
-  
-[LiDARTools_envi5.2_classic](http://bcal.boisestate.edu/?wpdmdl=23172)  
-[LiDARTools_envi5.3_classic](http://bcal.boisestate.edu/?wpdmdl=23192)  
+[bcal_lidar_tools_envi52](http://bcal.boisestate.edu/?wpdmdl=24922)  
+[bcal_lidar_tools_envi52_classic](http://bcal.boisestate.edu/?wpdmdl=24942) 
+[bcal_lidar_tools_envi53](http://bcal.boisestate.edu/?wpdmdl=24962)   
+[bcal_lidar_tools_envi53_classic](http://bcal.boisestate.edu/?wpdmdl=24982)  
 **We no longer support the IDL Virtual Machine version of our tools** [LiDARTools_2.x.x-dev11-idl_vm](http://bcal.boisestate.edu/?wpdmdl=13422) 
 
 **Installation Instructions**

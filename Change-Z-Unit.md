@@ -1,0 +1,1 @@
+This tool converts the elevation value of a LAS file between between feet and meters. 

@@ -26,7 +26,8 @@
    - [Tile LAS File(s)](https://github.com/bcal-lidar/tools/wiki/TileLAS)  
    - [Reclassify LAS File(s)](https://github.com/bcal-lidar/tools/wiki/ReclassifyLAS)  
    - [Decimate LAS File(s)](https://github.com/bcal-lidar/tools/wiki/DecimateLAS)  
-   - [Subset LAS Files(s)](https://github.com/bcal-lidar/tools/wiki/SubsetLAS)  
+   - [Subset LAS File(s)](https://github.com/bcal-lidar/tools/wiki/SubsetLAS)  
+   - [Export LAS File(s)] (https://github.com/bcal-lidar/tools/wiki/ExportLAS
 + [Create Vegetation Height Groups](https://github.com/bcal-lidar/tools/wiki/HeightGroups)  
 + [Create Elevation Profile(s)](https://github.com/bcal-lidar/tools/wiki/ProfileLAS)  
 + [3D Lidar Viewer](https://github.com/bcal-lidar/tools/wiki/3DViewer)  

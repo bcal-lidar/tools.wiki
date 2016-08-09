@@ -4,7 +4,7 @@
 + [Tools Overview](https://github.com/bcal-lidar/tools/wiki/ToolsOverview) 
 + [How to Cite](https://github.com/bcal-lidar/tools/wiki/Citation)
 + [List of Publications] (https://github.com/bcal-lidar/tools/wiki/toolsusage)    
-### Tool Overview  
+**Tool Overview**  
 + [Preform Height Filtering](https://github.com/bcal-lidar/tools/wiki/HeightFiltering)  
 + [Assign Vegetation Height](https://github.com/bcal-lidar/tools/wiki/Assign-Vegetation-Height)
 + Create Raster Products

@@ -38,6 +38,8 @@ This tool is meant to convert LiDAR point data into various raster vegetation pr
     * **Percent of Vegetation in Height Range** - Percent of vegetation in height ranges 0-1m, 1-2.5m, 2.5-10m, 10-20m, 20-30m, and >30m within each pixel. Percent of Vegetation = Number of vegetation returns in the range/Total vegetation returns
     * **Canopy Relief Ratio** - Canopy relief ratio of points within each pixel. Canopy relief ratio = ((HMEAN - HMIN))/((HMAX - HMIN))
     * **Texture of Heights** - Texture of height of points within each pixel. Texture = St. Dev. (Height > Ground Threshold and Height < Crown Threshold).
+    * **Foliage Height Diversity (FHD)-All points** - FHD = Summation psubi *ln psubi where pi is the proportion of horizontal foliage coverage in the ith layer to the sum of the foliage coverage of all the layers (using all points)
+    * **Foliage Height Diversity (FHD)-Points above ground** - FHD calculated only using  points above GT
   * Click "OK"
   * Select the output file, or save to memory. (If multiple files are selected and the "Mosaic multiple files?" box is unchecked, the user will be prompted for an output directory instead.)
 

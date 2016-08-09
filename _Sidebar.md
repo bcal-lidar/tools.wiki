@@ -5,6 +5,7 @@
 + [How to Cite](https://github.com/bcal-lidar/tools/wiki/Citation)
 + [List of Publications] (https://github.com/bcal-lidar/tools/wiki/toolsusage)    
 + [Preform Height Filtering](https://github.com/bcal-lidar/tools/wiki/HeightFiltering)  
++ [Assign Vegetation Height](https://github.com/bcal-lidar/tools/wiki/Assign)
 + Create Raster Products
    - [Create Bare-earth DEM](https://github.com/bcal-lidar/tools/wiki/BareDEM)  
    - [Create Topographic Products (Bare-earth)](https://github.com/bcal-lidar/tools/wiki/TopoBare)  

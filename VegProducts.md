@@ -40,7 +40,7 @@ This tool is meant to convert LiDAR point data into various raster vegetation pr
     * **Texture of Heights** - Texture of height of points within each pixel. Texture = St. Dev. (Height > Ground Threshold and Height < Crown Threshold).
     * **Foliage Height Diversity (FHD)-All points** -   
 [[images/FHD.jpg]]  
-where pi is the proportion of horizontal foliage coverage in the ith layer to the sum of the foliage coverage of all the layers (using all points)
+where pi is the proportion of the number of lidar returns in the ith layer to the sum of lidar points of all the layers (using all points)
     * **Foliage Height Diversity (FHD)-Points above ground** - FHD calculated only using  points above GT
   * Click "OK"
   * Select the output file, or save to memory. (If multiple files are selected and the "Mosaic multiple files?" box is unchecked, the user will be prompted for an output directory instead.)

@@ -13,5 +13,3 @@ This tool is used convert the elevation value of LAS file(s) between feet and me
 ## Notes: ##
 
 This tool requires data that are in the LAS format.
-
-[[images/InfoScreen.jpg]]

@@ -7,6 +7,7 @@
 **Tool Overview**  
 + [Preform Height Filtering](https://github.com/bcal-lidar/tools/wiki/HeightFiltering)  
 + [Assign Vegetation Height](https://github.com/bcal-lidar/tools/wiki/Assign-Vegetation-Height)
++ [Reassign LAS Classification From Vegetation Height](https://github.com/bcal-lidar/tools/wiki/Reassign-LAS-Classification)
 + Create Raster Products
    - [Create Bare-earth DEM](https://github.com/bcal-lidar/tools/wiki/BareDEM)  
    - [Create Topographic Products (Bare-earth)](https://github.com/bcal-lidar/tools/wiki/TopoBare)  

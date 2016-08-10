@@ -1,6 +1,6 @@
 # Scientific Publications #
 
-This section lists scientific papers that reported using BCAL Lidar Tools for their lidar data processing and analysis. If you have used BCAL Lidar Tools for your research, please kindly send the publication link to bcal@boisestate.edu. 
+This section lists scientific papers that reported using BCAL Lidar Tools for their lidar data processing and analysis. If you have used BCAL Lidar Tools for your research or teaching, please kindly send the publication or product link to bcal@boisestate.edu. 
 
 In addition to the below, a list of BCAL publications is available here: [http://bcal.boisestate.edu/research/publications/](http://bcal.boisestate.edu/research/publications/).
 

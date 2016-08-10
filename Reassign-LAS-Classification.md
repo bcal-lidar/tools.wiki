@@ -4,8 +4,8 @@ This tool is meant to allow users to reclassify a LAS file that was height filte
 
 ## Usage:  
   * Select the input file(s).  
-  * Enter the ground threshold below which points will be classified as ground (Classification 2)
-  * Enter the canopy threshold above which points will be classified as unclassified (Classification 1)
+  * Enter the ground threshold below which points will be classified as ground (Class 2)
+  * Enter the canopy threshold above which points will be classified as unclassified (Class 1)
   * Select the output directory. The output files will be saved in the new directory with the same name as the input files.
 
 ## Notes:  

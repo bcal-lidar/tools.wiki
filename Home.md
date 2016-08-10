@@ -38,7 +38,6 @@ BCAL Lidar Tools are open-source tools for processing, analyzing and visualizing
 <b>Request</b>
 <ul><li>The BCAL Lidar Tools are widely used by a variety of university, federal and state agencies for research and teaching throughout the world. If you are using it for research or teaching purposes, please send the link to your work (e.g. publication/project/course) to Email: bcal@boisestate.edu<br>
 
-
 <b>Development</b>
 <ul><li>BCAL Lidar Tools are under active development. If you want to contribute in code <a href='DevelopersGuide'>development</a>, please feel free to contact us.</li></ul>
 

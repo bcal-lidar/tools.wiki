@@ -4,139 +4,52 @@ This section lists scientific papers that reported using BCAL Lidar Tools for th
 
 In addition to the below, a list of BCAL publications is available here: [http://bcal.boisestate.edu/research/publications/](http://bcal.boisestate.edu/research/publications/).
 
-  * Alam, M. M., Strandgard, M. N., Brown, M. W., & Fox, J. C. (2012). Improving the productivity of mechanised harvesting systems using remote sensing. Australian forestry, 75(4), 238-245.  
-  * Anderson, D. L., & Ames, D. P. (2011). A method for extracting stream channel flow paths from LiDAR point cloud data. Journal of Spatial Hydrology, 11(1).  
+  *  Alam, Muhammad M., Martin N. Strandgard, Mark W. Brown, and Julian C. Fox. 2012. “Improving the Productivity of Mechanised Harvesting Systems Using Remote Sensing.” Australian Forestry 75 (4): 238–245. doi:10.1080/00049158.2012.10676408.
+  *  Anderson, Danny L., and Daniel P. Ames. 2011. “A Method for Extracting Stream Channel Flow Paths from LiDAR Point Cloud Data.” Journal of Spatial Hydrology 11 (1). http://www.hydromap.com/josh/index.php/JOSH/article/view/97.
+  *  Bright, B. C., J. A. Hicke, and A. T. Hudak. 2012. “Landscape-Scale Analysis of Aboveground Tree Carbon Stocks Affected by Mountain Pine Beetles in Idaho.” Environmental Research Letters 7 (4): 45702. doi:10.1088/1748-9326/7/4/045702.
+  *  Bright, Benjamin C., Jeffrey A. Hicke, and Andrew T. Hudak. 2012. “Estimating Aboveground Carbon Stocks of a Forest Affected by Mountain Pine Beetle in Idaho Using Lidar and Multispectral Imagery.” Remote Sensing of Environment 124 (September): 270–281. doi:10.1016/j.rse.2012.05.016.
+  *  Bright, Benjamin C., Andrew T. Hudak, Robert McGaughey, Hans-Erik Andersen, and José Negrón. 2013. “Predicting Live and Dead Tree Basal Area of Bark Beetle Affected Forests from Discrete-Return Lidar.” Canadian Journal of Remote Sensing 39 (sup1): S99–S111. doi:10.5589/m13-027.
+  *  Bunting, Peter, John Armston, Daniel Clewley, and Richard M. Lucas. 2013. “Sorted Pulse Data (SPD) library—Part II: A Processing Framework for LiDAR Data from Pulsed Laser Systems in Terrestrial Environments.” Computers & Geosciences 56 (July): 207–215. doi:10.1016/j.cageo.2013.01.010.
+  *  Evans, Jeffrey S., Andrew T. Hudak, Russ Faux, and Alistair M. S. Smith. 2009. “Discrete Return Lidar in Natural Resources: Recommendations for Project Planning, Data Processing, and Deliverables.” Remote Sensing 1 (4): 776–794. doi:10.3390/rs1040776.
+  *  Forsberg, DANIEL. 2011. “Automatic Bridge Detection in Airborne Laser Scanned Data.” Master of Science, Göteborg, Sweden: Chalmers University of Technology.
+  *  Glenn, N. F., L. P. Spaete, T. T. Sankey, D. R. Derryberry, S. P. Hardegree, and J. J. Mitchell. 2011. “Errors in LiDAR-Derived Shrub Height and Crown Area on Sloped Terrain.” Journal of Arid Environments 75 (4): 377–382. doi:10.1016/j.jaridenv.2010.11.005.
+  *  Glenn, Nancy F., Amy Neuenschwander, Lee A. Vierling, Lucas Spaete, Aihua Li, Douglas J. Shinneman, David S. Pilliod, Robert S. Arkle, and Susan K. McIlroy. 2016. “Landsat 8 and ICESat-2: Performance and Potential Synergies for Quantifying Dryland Ecosystem Vegetation Cover and Biomass.” Remote Sensing of Environment, Landsat 8 Science Results, 185 (November): 233–242. doi:10.1016/j.rse.2016.02.039.
+  *  Gould, Samuel B., Nancy F. Glenn, Temuulen T. Sankey, and James P. McNamara. 2013. “Influence of a Dense, Low-Height Shrub Species on the Accuracy of a Lidar-Derived DEM.” Photogrammetric Engineering & Remote Sensing 79 (5): 421–431. doi:10.14358/PERS.79.5.421.
+  *  Harpold, A. A., J. A. Marshall, S. W. Lyon, T. B. Barnhart, B. A. Fisher, M. Donovan, K. M. Brubaker, et al. 2015. “Laser Vision: Lidar as a Transformative Tool to Advance Critical Zone Science.” Hydrol. Earth Syst. Sci. 19 (6): 2881–2897. doi:10.5194/hess-19-2881-2015.
+  *  Haugen, Benjamin D. 2016. “Qualitative and Quantitative Comparative Analyses of 3D LiDAR Landslide Displacement Field Measurements.” Thesis, Colorado School of Mines. Arthur Lakes Library. https://dspace.library.colostate.edu:443/handle/11124/170043.
+  *  Hruska, Ryan, Jessica Mitchell, Matthew Anderson, and Nancy F. Glenn. 2012. “Radiometric and Geometric Analysis of Hyperspectral Imagery Acquired from an Unmanned Aerial Vehicle.” Remote Sensing 4 (9): 2736–2752. doi:10.3390/rs4092736.
+  *  Huang, H., T. Link, A. Smith, and C. Chen. 2011. “Accuracy of the LiDAR-Derived DEM in Dense Shrub Areas in Mountainous NW US.” In 2011 IEEE International Conference on Spatial Data Mining and Geographical Knowledge Services (ICSDM), 373–377. doi:10.1109/ICSDM.2011.5969067.
+  *  Hwang, Se-Ran, Seong-Joon Kim, and Im-Pyeong Lee. 2010. “Detection of Forest Areas using Airborne LIDAR Data.” Journal of Korea Spatial Information Society 18 (3): 23–32.
+  *  Idrees, Mohammed Oludare, Vahideh Saeidi, Biswajeet Pradhan, and Helmi Zulhaidi Mohd Shafri. 2015. “Maximizing Urban Features Extraction from Multi-Sensor Data with Dempster-Shafer Theory and HSI Data Fusion Techniques.” ResearchGate 3 (2): 218–228.
+  *  Idrees, Mohammed, Helmi Zulhaidi Mohd Shafri, and Vahideh Saeidi. 2013. “IMAGING SPECTROSCOPY AND LIGHT DETECTION AND RANGING DATA FUSION FOR URBAN FEATURES EXTRACTION.” American Journal of Applied Sciences 10 (12): 1575–1585.
+  *  Julge, Kalev, Artu Ellmann, and Anti Gruno. 2014. “Performance Analysis of Freeware Filtering Algorithms for Determining Ground Surface from Airborne Laser Scanning Data.” Journal of Applied Remote Sensing 8 (1): 83573–83573. doi:10.1117/1.JRS.8.083573.
+  *  Kormos, P. R., D. Marks, C. J. Williams, H. P. Marshall, P. Aishlin, D. G. Chandler, and J. P. McNamara. 2013. “Soil, Snow, Weather, and Sub-Surface Storage Data from a Mountain Catchment in the Rain–snow Transition Zone.” Earth System Science Data Discussions 6 (2): 811–836. doi:10.5194/essdd-6-811-2013.
+  *  Kormos, Patrick R., Danny Marks, Frederick B. Pierson, C. Jason Williams, Stuart P. Hardegree, Scott Havens, Andrew Hedrick, Jonathan D. Bates, and Tony J. Svejcar. n.d. “Ecosystem Water Availability in Juniper versus Sagebrush Snow-Dominated Rangelands.” Rangeland Ecology & Management. doi:10.1016/j.rama.2016.05.003.
+  *  Krieger, Kacy E. 2012. The Topographic Form and Evolution of Thermal Erosion Features: A First Analysis Using Airborne and Ground-Based LiDAR in Arctic Alaska. Idaho State University.
+  *  Luo, Shezhou, Jing M. Chen, Cheng Wang, Xiaohuan Xi, Hongcheng Zeng, Dailiang Peng, and Dong Li. 2016. “Effects of LiDAR Point Density, Sampling Size and Height Threshold on Estimation Accuracy of Crop Biophysical Parameters.” Optics Express 24 (11): 11578–11593. doi:10.1364/OE.24.011578.
+  *  Magarick, Joshua F. 2013. “Improving Vegetation and Background Discrimination from Hyperspectral Imaging (HSI) and Light Detection and Ranging (LiDAR) Fusion Using an Added Shortwave Infrared (SWIR) HSI Component.” Thesis. http://mars.gmu.edu/handle/1920/8015.
+  *  Mariappan, Muneeswaran, Subbaraj Lingava, Ramalingam Murugaiyan, Vani Krishnan, Srinivasa Raju Kolanuvada, and Rama Subbu Lakshmi Thirumeni. 2012. “Carbon Accounting of Urban Forest in Chennai City Using Lidar Data.” European Journal of Scientific Research 81 (3): 314–328.
+  *  Mitchell, Jessica, Nancy Glenn, Matthew Anderson, and Ryan Hruska. 2016. “Flight Considerations and Hyperspectral Image Classifications for Dryland Vegetation Management from a Fixed-Wing UAS.” Environmental Management and Sustainable Development 5 (2): 41–57. doi:10.5296/emsd.v5i2.9343.
+  *  Mitchell, Jessica J., Nancy F. Glenn, Temuulen T. Sankey, DeWayne R. Derryberry, Matthew O. Anderson, and Ryan C. Hruska. 2011. “Small-Footprint Lidar Estimations of Sagebrush Canopy Characteristics.” Photogrammetric Engineering & Remote Sensing 77 (5): 521–530. doi:10.14358/PERS.77.5.521.
+  *  Mitchell, Jessica J., Rupesh Shrestha, Lucas P. Spaete, and Nancy F. Glenn. 2015. “Combining Airborne Hyperspectral and LiDAR Data across Local Sites for Upscaling Shrubland Structural Information: Lessons for HyspIRI.” Remote Sensing of Environment, Special Issue on the Hyperspectral Infrared Imager (HyspIRI), 167 (September): 98–110. doi:10.1016/j.rse.2015.04.015.
+  *  Montealegre, Antonio Luis, María Teresa Lamelas, and Juan de la Riva. 2015. “Interpolation Routines Assessment in ALS-Derived Digital Elevation Models for Forestry Applications.” Remote Sensing 7 (7): 8631–8654. doi:10.3390/rs70708631.
+  *  Montealegre, Antonio Luis, María Teresa Lamelas, Mihai A. Tanase, and Juan de la Riva. 2014. “Forest Fire Severity Assessment Using ALS Data in a Mediterranean Environment.” Remote Sensing 6 (5): 4240–4265. doi:10.3390/rs6054240.
+  *  Murgoitio, Jayson, Rupesh Shrestha, Nancy Glenn, and Lucas Spaete. 2014. “Airborne LiDAR and Terrestrial Laser Scanning Derived Vegetation Obstruction Factors for Visibility Models.” Transactions in GIS 18 (1): 147–160. doi:10.1111/tgis.12022.
+  *  Sankey, Joel B., Nancy F. Glenn, Matthew J. Germino, Ann Inez N. Gironella, and Glenn D. Thackray. 2010. “Relationships of Aeolian Erosion and Deposition with LiDAR-Derived Landscape Surface Roughness Following Wildfire.” Geomorphology 119 (1–2): 135–145. doi:10.1016/j.geomorph.2010.03.013.
+  *  Sankey, Joel B., Darin J. Law, David D. Breshears, Seth M. Munson, and Robert H. Webb. 2013. “Employing Lidar to Detail Vegetation Canopy Architecture for Prediction of Aeolian Transport.” Geophysical Research Letters 40 (9): 1724–1728. doi:10.1002/grl.50356.
+  *  Sankey, Joel B., Sujith Ravi, Cynthia S. A. Wallace, Robert H. Webb, and Travis E. Huxman. 2012. “Quantifying Soil Surface Change in Degraded Drylands: Shrub Encroachment and Effects of Fire and Vegetation Removal in a Desert Grassland.” Journal of Geophysical Research: Biogeosciences 117 (G2): G02025. doi:10.1029/2012JG002002.
+  *  Sankey, Temuulen, and Nancy Glenn. 2011. “Landsat-5 TM and Lidar Fusion for Sub-Pixel Juniper Tree Cover Estimates in a Western Rangeland.” Photogrammetric Engineering & Remote Sensing 77 (12): 1241–1248. doi:10.14358/PERS.77.12.1241.
+  *  Sankey, Temuulen, Rupesh Shrestha, Joel B. Sankey, Stuart Hardegree, and Eva Strand. 2013. “Lidar-Derived Estimate and Uncertainty of Carbon Sink in Successional Phases of Woody Encroachment.” Journal of Geophysical Research: Biogeosciences 118 (3): 1144–1155. doi:10.1002/jgrg.20088.
+  *  Sankey, Temuulen Tsagaan. 2012. “Decadal-Scale Aspen Changes: Evidence in Remote Sensing and Tree Ring Data.” Applied Vegetation Science 15 (1): no–no. doi:10.1111/j.1654-109X.2011.01141.x.
+  *  Sankey, Temuulen Tsagaan, and Pamela Bond. 2011. “LiDAR-Based Classification of Sagebrush Community Types.” Rangeland Ecology & Management 64 (1): 92–98. doi:10.2111/REM-D-10-00019.1.
+  *  Sankey, Temuulen Tsagaan, Nancy Glenn, Sara Ehinger, Alex Boehm, and Stuart Hardegree. 2010. “Characterizing Western Juniper Expansion via a Fusion of Landsat 5 Thematic Mapper and Lidar Data.” Rangeland Ecology & Management 63 (5): 514–523. doi:10.2111/REM-D-09-00181.1.
+  *  Sankey, Temuulen Ts., Joel B. Sankey, Rene Horne, and Ashton Bedford. 2016. “Remote Sensing of Tamarisk Biomass, Insect Herbivory, and Defoliation: Novel Methods in the Grand Canyon Region, Arizona.” Photogrammetric Engineering & Remote Sensing 82 (8): 645–652. doi:10.1016/S0099-1112(16)30104-5.
+  *  Schmid, T., M. Rodríguez-Rastrero, P. Escribano, A. Palacios-Orueta, E. Ben-Dor, A. Plaza, R. Milewski, et al. 2016. “Characterization of Soil Erosion Indicators Using Hyperspectral Data From a Mediterranean Rainfed Cultivated Region.” IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 9 (2): 845–860. doi:10.1109/JSTARS.2015.2462125.
+  *  Shallcross, Alden. 2012. “LiDAR Investigations of Snow Distribution in Mountainous Terrain.” Boise State University Theses and Dissertations, December. http://scholarworks.boisestate.edu/td/349.
+  *  Spaete, Lucas P., Nancy F. Glenn, Dewayne R. Derryberry, Temuulen T. Sankey, Jessica J. Mitchell, and Stuart P. Hardegree. 2011. “Vegetation and Slope Effects on Accuracy of a LiDAR-Derived DEM in the Sagebrush Steppe.” Remote Sensing Letters 2 (4): 317–326. doi:10.1080/01431161.2010.515267.
+  *  Streutker, David R., and Nancy F. Glenn. 2006. “LiDAR Measurement of Sagebrush Steppe Vegetation Heights.” Remote Sensing of Environment 102 (1–2): 135–145. doi:10.1016/j.rse.2006.02.011.
+  *  Streutker, David R., Nancy F. Glenn, and Rupesh Shrestha. 2011. “A Slope-Based Method for Matching Elevation Surfaces.” Photogrammetric Engineering & Remote Sensing 77 (7): 743–750. doi:10.14358/PERS.77.7.743.
+  *  Tinkham, Wade T., Hongyu Huang, Alistair M. S. Smith, Rupesh Shrestha, Michael J. Falkowski, Andrew T. Hudak, Timothy E. Link, Nancy F. Glenn, and Danny G. Marks. 2011. “A Comparison of Two Open Source LiDAR Surface Classification Algorithms.” Remote Sensing 3 (3): 638–649. doi:10.3390/rs3030638.
+  *  Tinkham, Wade T., Alistair M. S. Smith, Hans-Peter Marshall, Timothy E. Link, Michael J. Falkowski, and Adam H. Winstral. 2014. “Quantifying Spatial Distribution of Snow Depth Errors from LiDAR Using Random Forest.” Remote Sensing of Environment 141 (February): 105–115. doi:10.1016/j.rse.2013.10.021.
+  *  Yamamoto, Kristina H., Rebecca L. Powell, Sharolyn Anderson, and Paul C. Sutton. 2012. “Using LiDAR to Quantify Topographic and Bathymetric Details for Sea Turtle Nesting Beaches in Florida.” Remote Sensing of Environment 125 (October): 125–133. doi:10.1016/j.rse.2012.07.016.
 
-  * Arrowsmith, J. R., Glenn, N., Crosby, C. J., & Cowgill, E. (2008, August). Current capabilities and community needs for software tools and educational resources for use with LiDAR high resolution topography data. In Proceedings of the Open Topography Meeting held in San Diego, California, on August (Vol. 8, p. 2008).
-
-  * Barber, K., Langdon, P., & Blundell, A. (2008).  Dating the Glen Garry Tephra: A widespread late- Holocene marker horizon in the peatlands of northern Britain, The Holocene, 18(1), 31-43.
-
-  * Bright, B. C., Hicke, J. A., & Hudak, A. T. (2012). Landscape-scale analysis of aboveground tree carbon stocks affected by mountain pine beetles in Idaho. Environmental Research Letters, 7(4), 045702.
-
-  * Bright, B. C., Hudak, A. T., McGaughey, R., Andersen, H. E., & Negrón, J. (2013). Predicting live and dead tree basal area of bark beetle affected forests from discrete-return lidar. Canadian Journal of Remote Sensing,39(sup1), S99-S111.
-
-  * Bunting, P., Armston, J., Clewley, D., & Lucas, R. M. (2013). Sorted pulse data (SPD) library—Part II: A processing framework for LiDAR data from pulsed laser systems in terrestrial environments. Computers & Geosciences,56, 207-215.
-
-  * Chasmerc, K. Y. JAJ Bernia, N. Kljunb, E. Van Gorsela, V. Haverda, R. LEUNINGa, A. Cabello-Leblica, A. Helda, C. 
-Hopkinsonc, L. COSTA, E. D. M., & SEMICLASSICO, Q. E. UNIVERSIDADE FEDERAL DE ALFENAS.
-DE MAR, T. O. S. S. A. (2011). PROCESOS DE CLASIFICACIÓN DE LA INFORMACIÓN DEL LÁSER ESCÁNER TERRESTRES, EL CASO DE VILA VELLA EN.
-
-  * Filippi, A. M., Güneralp, İ., & Randall, J. (2014). Hyperspectral remote sensing of aboveground biomass on a river meander bend using multivariate adaptive regression splines and stochastic gradient boosting. Remote Sensing Letters, 5(5), 432-441.
-
-  * Forsberg, D., 2011. Automatic bridge detection in airborne laser scanned data. Master of Science thesis. Chalmers University of Technology, Sweden.
-
-  * García, M., Gajardo, J., Riaño, D., Zhao, K., Martín, P., & Ustin, S. (2015). Canopy clumping appraisal using terrestrial and airborne laser scanning.Remote Sensing of Environment, 161, 78-88.
-
-  * Glenn, N.F., Spaete, L.P., Sankey, T.T., Derryberry, D.R., Hardegree, S.P., Mitchell, J.J., 2011. Errors in LiDAR-derived shrub height and crown area on sloped terrain, Journal of Arid Environments, 75 (4), 377-382.
-
-  * Glenn, N., Mitchella, J., Spaetea, L., Sankeya, T., Shresthaa, R., & Hardegreeb, S. Modeling Semiarid Low-Height Vegetation with Airborne LiDAR. International Journal of Remote Sensing, 30, 23.
-
-  * Gould, S. B., Glenn, N. F., Sankey, T. T., & McNamara, J. P. (2013). Influence of a dense, low-height shrub species on the accuracy of a LiDAR-derived DEM. Photogrammetric Engineering & Remote Sensing, 79(5), 421-431.
-
-  * Haugen, B. D. (2016). QUALITATIVE AND QUANTITATIVE COMPARATIVE ANALYSES OF 3D LIDAR LANDSLIDE DISPLACEMENT FIELD MEASUREMENTS (Doctoral dissertation, Colorado School of Mines).
-
-  * He, C., & Killinger, D. K. (1994, February). Pump and Stress Induced Dual Polarization Wavelength Shifts in a Single Frequency 2.1 µm Ho, Tm: YAG Microchip Laser. In Advanced Solid State Lasers (p. HL3). Optical Society of America.
-
-  * Hruska, R., Mitchell, J., Anderson, M., & Glenn, N. F. (2012). Radiometric and geometric analysis of hyperspectral imagery acquired from an unmanned aerial vehicle. Remote Sensing, 4(9), 2736-2752.
-
-  * Huang, H., Link, T., Smith, A., & Chen, C. (2011, June). Accuracy of the LiDAR-derived DEM in dense shrub areas in mountainous NW US. In Spatial Data Mining and Geographical Knowledge Services (ICSDM), 2011 IEEE International Conference on (pp. 373-377). IEEE.
-
-  * Idrees, M. O., Saeidi, V., Pradhan, B., & Shafri, H. Z. M. (2015). Maximizing Urban Features Extraction from Multi-sensor Data with Dempster-Shafer Theory and HSI Data Fusion Techniques. Asian Journal of Applied Sciences (ISSN: 2321–0893), 3(02).
-
-  * J.A.J. Berni, N. Kljun, E. Van Gorsel, V. Haverd, R .LEUNING, A. Cabello-Leblic, A. Held, C. Hopkinson, L. Chasmer, K.   Youngento. 2011. 3d Spatial Distribution of Biophysical Parameters Derived From Hyperspectral and Lidar Remote Sensing. Improving the Constraints in Land Surface Modelling. 34th International Symposium on Remote Sensing of Environment, Sydney, Australia, 10-15 April 2011.
-
-  * Krieger, K. E. (2012). The topographic form and evolution of thermal erosion features: A first analysis using airborne and ground-based LiDAR in Arctic Alaska (Doctoral dissertation, Idaho State University).
-
-  * Kormos, P. R., Marks, D., McNamara, J. P., Williams, C. J., Marshall, H. P., Aishlin, P., & Chandler, D. G. (2013). CHAPTER TWO: SOIL, SNOW, WEATHER, AND SUB-SURFACE STORAGE DATA FROM A MOUNTAIN CATCHMENT IN THE RAIN-SNOW TRANSITION ZONE. DEFENSE COMMITTEE AND FINAL READING APPROVALS, 9.
-
-  * Kormos, P. R., Marks, D., Williams, C. J., Marshall, H. P., Aishlin, P., Chandler, D. G., & McNamara, J. P. (2014). Soil, snow, weather, and sub-surface storage data from a mountain catchment in the rain–snow transition zone. Earth System Science Data, 6(1), 165-173.
-
-  * Kormos, P. R., Marks, D., Williams, C. J., Marshall, H. P., Aishlin, P., Chandler, D. G., & McNamara, J. P. (2013). Soil, snow, weather, and sub-surface storage data from a mountain catchment in the rain–snow transition zone. Earth System Science Data Discussions, 6(2), 811-835.
-
-  * Leitold, V., Keller, M., Morton, D. C., Cook, B. D., & Shimabukuro, Y. E. (2015). Airborne lidar-based estimates of tropical forest structure in complex terrain: opportunities and trade-offs for REDD+. Carbon Balance Manag, 10.
-
-  * Leprince, S., Hudnut, K. W., Akciz, S. O., Hinojosa-Corona, A., & Fletcher, J. M. (2011). Surface rupture and slip variation induced by the 2010 El Mayor–Cucapah earthquake, Baja California, quantified using COSI-Corr analysis on pre-and post-earthquake LiDAR acquisitions. EP41A–0596.
-
-  * Li, A., Glenn, N. F., Olsoy, P. J., Mitchell, J. J., & Shrestha, R. (2015). Aboveground biomass estimates of sagebrush using terrestrial and airborne LiDAR data in a dryland ecosystem. Agricultural and Forest Meteorology,213, 138-147.
-
-  * Long, B., Cottin, A., & Collin, A. (2007, July). What Optech’s bathymetric LiDAR sees underwater. In Geoscience and Remote Sensing Symposium, 2007. IGARSS 2007. IEEE International (pp. 3170-3173). 
-
-  * Magarick, J. F. (2013). Improving Vegetation and Background Discrimination from Hyperspectral Imaging (HSI) and Light Detection and Ranging (LiDAR) Fusion Using an Added Shortwave Infrared (SWIR) HSI Component (Doctoral dissertation).
-
-  * Mariappan, M., Krishnan, V., Murugaiya, R., & Kolanuvada, S. R. (2015). URBAN FOREST CANOPY EXTRACTION USING LIDAR DATA. Environmental Engineering & Management Journal (EEMJ), 14(10).
-
-  * Marshall, H., Marks, D. G., Winstral, A. H., Shrestha, R., & Hudak, A. T. (2010, December). Estimating SWE distribution with a combination of ground-based radar measurements, modeling and remote sensing. In AGU Fall Meeting Abstracts (Vol. 1, p. 01).
-
-  * Merritts, D. (2008). WORKSHOP ON STUDYING EARTH SURFACE PROCESSES WITH HIGH-RESOLUTION TOPOGRAPHIC DATA (Doctoral dissertation, Department of Geology and Geophysics, Boston College).
-
-  * Mitchell, J. J., Glenn, N. F., Sankey, T. T., Derryberry, D. R., Anderson, M. O., & Hruska, R. C. (2011). Small-footprint LiDAR estimations of sagebrush canopy characteristics. Photogrammetric Engineering & Remote Sensing,77(5), 521-530.
-
-  * Mitchell, J. J., Shrestha, R., Spaete, L. P., & Glenn, N. F. (2015). Combining airborne hyperspectral and LiDAR data across local sites for upscaling shrubland structural information: Lessons for HyspIRI. Remote Sensing of Environment, 167, 98-110.
-
-  * Mitchell, J., Shrestha, R., Spaete, L., & Glenn, N. F. Combined airborne LiDAR and spectral satellite data for three-dimensional fuels mapping in sagebrush-steppe.
-
-  * Montealegre, A. L., Lamelas, M. T., & de la Riva, J. (2015). A comparison of open-source LiDAR Filtering algorithms in a mediterranean forest environment. Selected Topics in Applied Earth Observations and Remote Sensing, IEEE Journal of, 8(8), 4072-4085.
-
-  * Montealegre, A. L., Lamelas, M. T., Tanase, M. A., & de la Riva, J. (2014). Forest fire severity assessment using ALS data in a Mediterranean environment. Remote Sensing, 6(5), 4240-4265.
-
-  * Murgoitio, J. J. (2012). Visibility modeling with LiDAR derived forest variables (M.S. thesis, Idaho State University).
-
-  * Murgoitio, J., Shrestha, R., Glenn, N., & Spaete, L. (2014). Airborne LiDAR and terrestrial laser scanning derived vegetation obstruction factors for visibility models. Transactions in GIS, 18(1), 147-160.
-
-  * Novotny, J., Zemek, F., Pikl, M., & Janoutova, R. (2013, April). Airborne laser scanning for forest health status assessment and radiative transfer modelling. In EGU General Assembly Conference Abstracts (Vol. 15, p. 9019).
-
-  * Osborne, P.E., Milton, E.J., Leitão, P.J. 2011. Hyperspectral Monitoring of a Mediterranean Ecosystem – Castro Verde 2011. Nerc Geophysical Equipment Facility Scientific Report - Loan 934.
-
-  * Osborne, P. E., Milton, E. J., & Leitão, P. J. NERC GEOPHYSICAL EQUIPMENT FACILITY.
-
-  * Passalacqua, P., Belmont, P., Staley, D., Simley, J., Arrowsmith, J.R., et al..(2015). Analyzing high resolution topography for advancing the understanding of mass and energy transfer through landscapes: A review. Earth-Science Reviews, Elsevier, 148, pp.174-193.
-
-  * Rozar, E. J. (2015). Defining Antecedent Topography at Coral Pink Sand Dunes, Kane County, Utah: The Influence of Structural Controls on Dune-field Boundary Conditions and Holocene Landscape Evolution (M.S. thesis, Boise State University).
-
-  * Samberg, A. (2007). An implementation of the ASPRS LAS standard. InISPRS Workshop on Laser Scanning and SilviLaser (pp. 363-372).
-
-  * Sankey, T., & Glenn, N. (2011). Landsat-5 TM and lidar fusion for sub-pixel juniper tree cover estimates in a western rangeland. Photogrammetric Engineering & Remote Sensing, 77(12), 1241-1248.
-
-  * Sankey, T. T., & Bond, P. (2011). LiDAR-based classification of sagebrush community types. Rangeland ecology & management, 64(1), 92-98.
-
-  * Sankey, T., Shrestha, R., Sankey, J. B., Hardegree, S., & Strand, E. (2013). Lidar‐derived estimate and uncertainty of carbon sink in successional phases of woody encroachment. Journal of Geophysical Research: Biogeosciences, 118(3), 1144-1155.
-
-  * Sankey, J. B., Germino, M. J., & Glenn, N. F. (2009). Relationships of post-fire aeolian transport to soil and atmospheric conditions. Aeolian Research,1(1), 75-85.
-
-  * Sankey, J., Glenn, N., & Germino, M. (2007, October). Post-fire Wind Erosion in Semiarid Shrub Steppe: Observations from Field and Remotely Sensed Data. In 2007 GSA Denver Annual Meeting.
-
-  * SANKEY, T. T., MITCHELL, J. J., & HARDEGREE, S. P. Vegetation and slope effects on accuracy of a LiDAR-derived DEM in the sagebrush steppe.
-
-  * Sankey, J. B., Ravi, S., Wallace, C. S., Webb, R. H., & Huxman, T. E. (2012). Quantifying soil surface change in degraded drylands: Shrub encroachment and effects of fire and vegetation removal in a desert grassland. Journal of Geophysical Research: Biogeosciences, 117(G2).
-
-  * Schmid, T., Rodríguez-Rastrero, M., Escribano, P., Palacios-Orueta, A., Ben-Dor, E., Plaza, A., ... & Pelayo, M. Characterization of Soil Erosion Indicators Using Hyperspectral Data From a Mediterranean Rainfed Cultivated Region.
-
-  * Shallcross, A. T. (2012). LiDAR investigations of snow distribution in mountainous terrain (M.S. thesis, Boise State University).
-
-  * Singh, K. K., Chen, G., McCarter, J. B., & Meentemeyer, R. K. (2015). Effects of LiDAR point density and landscape context on estimates of urban forest biomass. ISPRS Journal of Photogrammetry and Remote Sensing,101, 310-322.
-
-  * Singh, K. K., Davis, A. J., & Meentemeyer, R. K. (2015). Detecting understory plant invasion in urban forests using LiDAR. International Journal of Applied Earth Observation and Geoinformation, 38, 267-279.
-
-  * Spaete, L. P., Glenn, N. F., & Shrestha, R. (2011). Estimating semiarid vegetation height from GLAS data. In 34th international symposium on remote sensing of environment The GEOSS Era (Vol. 34).
-
-  * Spaete, L., Glenn, N., Derryberry, D., Sankey, T., Mitchell, J., Hardegree, S., 2011. Vegetation and slope effects on accuracy of a LiDAR-derived DEM in the sagebrush steppe. Remote Sensing Letters, 2 (4), 317-326.
-
-  * Streutker, D. and Glenn, N., 2006. LiDAR measurement of sagebrush steppe vegetation heights. Remote Sensing of Environment, 102, 135-145.
-
-  * Streutker, D. R., Glenn, N. F., & Shrestha, R. (2011). A slope-based method for matching elevation surfaces. Photogrammetric Engineering & Remote Sensing, 77(7), 743-750.
-
-  * Tinkham, W. T., Huang, H., Smith, A., Shrestha, R., Falkowski, M. J., Hudak, A. T., ... & Marks, D. G. (2011). A comparison of two open source LiDAR surface classification algorithms. Remote Sensing, 3(3), 638-649.
-
-  * Tinkham, W. T., Smith, A. M., Marshall, H. P., Link, T. E., Falkowski, M. J., & Winstral, A. H. (2014). Quantifying spatial distribution of snow depth errors from LiDAR using Random Forest. Remote Sensing of Environment, 141, 105-115.
-
-  * Wanner, X. (2013). Analyse de la qualité des MNT issus de vols LiDAR en forêt de montagne (Doctoral dissertation, INSA de Strasbourg).
-
-  * West, M.S., Resmini, R.G., 2009. Hyperspectral imagery and LiDAR for geological analysis of Cuprite, Nevada. Proc. SPIE 7334, Algorithms and Technologies for Multispectral, Hyperspectral, and Ultraspectral Imagery XV, 73341C (April 27, 2009); doi:10.1117/12.819315.
-
-  * Yamamoto, K. H., Powell, R. L., Anderson, S., & Sutton, P. C. (2012). Using LiDAR to quantify topographic and bathymetric details for sea turtle nesting beaches in Florida. Remote Sensing of Environment, 125, 125-133.
-
-  * Yang, P., Ames, D. P., Fonseca, A., Anderson, D., Shrestha, R., Glenn, N. F., & Cao, Y. (2014). What is the effect of LiDAR-derived DEM resolution on large-scale watershed model results?. Environmental Modelling & Software,58, 48-57.
-
-  * Yang, Y., & Lin, Y. (2009, October). A novel deformable model for urban vegetation detection using LiDAR data. In Image and Signal Processing, 2009. CISP'09. 2nd International Congress on (pp. 1-5). IEEE.
-
-  * Yun, Y., and Ying, L., 2009. A Novel Deformable Model for Urban Vegetation Detection Using LiDAR Data. 2nd International Congress on Image and Signal Processing, 2009. CISP '09. pp. 1-5.
